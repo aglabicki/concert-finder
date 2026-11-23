@@ -1,0 +1,192 @@
+{
+  "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+  "eventId": "25741fabc32019ee",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "Bedouine",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "The Ark",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Ann Arbor, MI",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-12-05",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "20:00",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "19:30",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://mutotix.umich.edu/6609",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Ticket seller blocked automated access; current inventory not verified."
+    },
+    "agePolicy": {
+      "value": "All ages",
+      "sourceIds": [
+        "faq"
+      ],
+      "unknownReason": null
+    },
+    "styleEvidence": {
+      "value": "Gentle fingerpicked folk with intimate nostalgic songwriting and orchestral touches; guest Other Delights.",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "event",
+        "url": "https://theark.org/event/bedouine-261205/",
+        "retrievedAt": "2026-11-10T17:38:58Z",
+        "excerpt": "Doors Open: 7:30 PM"
+      },
+      {
+        "id": "faq",
+        "url": "https://theark.org/faq/",
+        "retrievedAt": "2026-11-10T17:38:58Z",
+        "excerpt": "The Ark is an all ages venue."
+      }
+    ],
+    "warnings": [
+      "Posted ticket range is $35–$46.50 all-in.",
+      "Timezone mapped from the venue location in Ann Arbor, Michigan."
+    ],
+    "costs": {
+      "ticket": {
+        "amount": 35,
+        "currency": "USD",
+        "basis": "lower-bound",
+        "sourceIds": [
+          "event"
+        ],
+        "assumption": null,
+        "unknownReason": null
+      },
+      "fees": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "exact",
+        "sourceIds": [
+          "event",
+          "faq"
+        ],
+        "assumption": "No additional processing fee added: the listed ticket price already includes it.",
+        "unknownReason": null
+      },
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No route mileage, fuel cost or departure point within Ann Arbor supplied."
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Parking choice and duration unknown; free street spaces after 6 PM are not guaranteed."
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No overnight plan supplied; not assumed necessary or free."
+      }
+    },
+    "travel": {
+      "minutes": null,
+      "mode": "driving",
+      "sourceIds": [],
+      "assumption": null,
+      "unknownReason": "Both origin city and venue are Ann Arbor, but a specific route time has not been verified."
+    }
+  },
+  "calculated": {
+    "weekday": "Saturday",
+    "knownSubtotal": 35,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: No additional processing fee added: the listed ticket price already includes it.",
+      "transport: No route mileage, fuel cost or departure point within Ann Arbor supplied.",
+      "parking: Parking choice and duration unknown; free street spaces after 6 PM are not guaranteed.",
+      "lodging: No overnight plan supplied; not assumed necessary or free.",
+      "Travel unknown: Both origin city and venue are Ann Arbor, but a specific route time has not been verified.",
+      "availability: Ticket seller blocked automated access; current inventory not verified."
+    ]
+  }
+}

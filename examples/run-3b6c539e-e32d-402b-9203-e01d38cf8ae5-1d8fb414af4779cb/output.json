@@ -1,0 +1,49 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "1d8fb414af4779cb",
+  "inputHash": "9097632c4a3339ae65bf29e421c860a4febc3509f123dc77f240135c908cb027",
+  "calculated": {
+    "weekday": "Tuesday",
+    "knownSubtotal": 35,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "ticket assumes: Lowest published all-in ticket price; range USD 35–46.50.",
+      "fees assumes: MUTO processing fees already included in ticket amount; not charged twice.",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Travel unknown: Exact local route time not verified",
+      "availability: Not published in checked sources"
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The venue describes Americana, roots, soulful piano and blues guitar, a plausible roots-oriented discovery for a Mt. Joy listener; this is an inference rather than evidence that you will like it. Try Light Up Your Window: https://www.youtube.com/watch?v=ju-k30jOJv0. The venue selected this track as an introduction to the artist, making it a useful preview. Verified 2026-11-10 America/Detroit using https://theark.org/event/jackie-greene-261117/ (official venue named video embed; playback not checked). I did not listen to the audio.",
+    "tradeoffs": [
+      "Published tickets USD 35–46.50 including processing fees; known subtotal USD 35 is a lower bound, not a total.",
+      "Local Ann Arbor show; exact drive time not verified.",
+      "Date 2026-11-17 (Tuesday), show 20:00 America/Detroit; check your own schedule."
+    ],
+    "uncertainties": [
+      "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+      "Transport, parking and lodging plan/cost remain unconfirmed.",
+      "Doors time may change.",
+      "All ages per venue FAQ; local route still needs checking."
+    ],
+    "sourceIds": [
+      "listing",
+      "faq"
+    ]
+  },
+  "decision": {
+    "status": "interested",
+    "feedback": ""
+  }
+}

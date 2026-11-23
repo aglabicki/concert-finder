@@ -1,0 +1,187 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "19f5c4f2620dcc86",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "Stevie Wonder",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "Fox Theatre",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Detroit, MI",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-12-08",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "20:00",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "19:00",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://www.ticketmaster.com/event/080065261D18D5BC",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": "Venue advertises on sale; live inventory not verified",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "agePolicy": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Not published in checked sources"
+    },
+    "styleEvidence": {
+      "value": "Pop and R&B songwriter performing Songs in the Key of Life in full.",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "listing",
+        "url": "https://www.313presents.com/events/detail/stevie-wonder",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+      },
+      {
+        "id": "route",
+        "url": "https://www.rome2rio.com/s/Ann-Arbor/Fox-Theatre-MI-USA",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: car route from Ann Arbor to Fox Theatre estimated at 44 minutes one way; event traffic not assessed."
+      }
+    ],
+    "costs": {
+      "ticket": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "fees": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      }
+    },
+    "travel": {
+      "minutes": 44,
+      "mode": "driving",
+      "sourceIds": [
+        "route"
+      ],
+      "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+      "unknownReason": null
+    }
+  },
+  "calculated": {
+    "weekday": "Tuesday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  }
+}

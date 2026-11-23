@@ -1,0 +1,46 @@
+{
+  "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "eventId": "fe7ce1b7ed814844",
+  "inputHash": "1695c40b90e0b68275034000d6c645505b171c1ff122a37ee9f7421c97d6d6c0",
+  "calculated": {
+    "weekday": "Sunday",
+    "knownSubtotal": 40,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: The listed all-in ticket price already includes processing fees; no double counting.",
+      "transport: Departure point, mileage and fuel costs unknown.",
+      "parking: Parking choice and duration not supplied.",
+      "lodging: Overnight plans not supplied.",
+      "Travel unknown: Local Ann Arbor venue, but exact departure point and driving route unverified.",
+      "availability: Ticket provider waiting room prevented inventory verification."
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The venue describes intimate singer-songwriter music with soul influences and relationship themes. That could suit your interest in emotive songwriting, though the stylistic match to your favorites is less direct. Try My Favorite Memory (Live Performance Video): https://www.youtube.com/watch?v=RPrfSz-h9c8. The venue features this performance from the artist, so it offers a specific sample to test whether the songwriting appeals to you. Link verified 2026-11-10 via https://theark.org/event/joshua-radin-261115/. The official venue page names and embeds this exact video; YouTube playback was not tested. I have not listened to the audio.",
+    "tradeoffs": [
+      "The Ark lists $40–$66.50 including processing fees; total outing cost and ticket inventory remain uncertain.",
+      "Sunday, 2026-11-15, 19:30 at The Ark in Ann Arbor, MI. You decide schedule fit.",
+      "All-ages policy is supported by the venue or ticket provider."
+    ],
+    "uncertainties": [
+      "Driving route time and some outing costs are unverified.",
+      "Listening can clarify taste but does not resolve practical unknowns."
+    ],
+    "sourceIds": [
+      "event",
+      "faq"
+    ]
+  },
+  "decision": {
+    "status": "maybe",
+    "feedback": "Because of the cost increase."
+  }
+}

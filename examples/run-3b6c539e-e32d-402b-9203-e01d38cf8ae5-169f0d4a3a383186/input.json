@@ -1,0 +1,187 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "169f0d4a3a383186",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "Little Big Town",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "Fox Theatre",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Detroit, MI",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-11-20",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "19:30",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "18:30",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://www.ticketmaster.com/event/080064C5EA9DD19D",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": "Venue advertises on sale; live inventory not verified",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "agePolicy": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Not published in checked sources"
+    },
+    "styleEvidence": {
+      "value": "Country group whose new album emphasizes storytelling and emotional ballads.",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "listing",
+        "url": "https://www.313presents.com/events/detail/little-big-town",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: Little Big Town, Fox Theatre, 2026-11-20, show 19:30, doors 18:30 local Michigan time. Country group whose new album emphasizes storytelling and emotional ballads. Venue advertises tickets on sale; price not displayed."
+      },
+      {
+        "id": "route",
+        "url": "https://www.rome2rio.com/s/Ann-Arbor/Fox-Theatre-MI-USA",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: car route from Ann Arbor to Fox Theatre estimated at 44 minutes one way; event traffic not assessed."
+      }
+    ],
+    "costs": {
+      "ticket": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "fees": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      }
+    },
+    "travel": {
+      "minutes": 44,
+      "mode": "driving",
+      "sourceIds": [
+        "route"
+      ],
+      "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+      "unknownReason": null
+    }
+  },
+  "calculated": {
+    "weekday": "Friday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  }
+}

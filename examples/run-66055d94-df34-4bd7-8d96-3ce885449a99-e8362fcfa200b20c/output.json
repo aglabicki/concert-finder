@@ -1,0 +1,46 @@
+{
+  "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "eventId": "e8362fcfa200b20c",
+  "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+  "calculated": {
+    "weekday": "Thursday",
+    "knownSubtotal": 29,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: The listed all-in ticket price already includes processing fees; no double counting.",
+      "transport: Departure point, mileage and fuel costs unknown.",
+      "parking: Parking choice and duration not supplied.",
+      "lodging: Overnight plans not supplied.",
+      "Travel unknown: Local Ann Arbor venue, but exact departure point and driving route unverified.",
+      "availability: Ticket provider waiting room prevented inventory verification."
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "Chamber-folk instrumentation and expressive songwriting make this a plausible discovery for the reflective side of your Mt. Joy interest. This is an inference from the venue description, not an audio judgment. Try Watercress (Live at Brorsons Kirke): https://www.youtube.com/watch?v=ZKasbP9n8_A. The venue-selected live performance gives you a concrete introduction to the artist in performance. It is not a promise of the concert setlist. Link verified 2026-11-10 via https://theark.org/event/s-carey-261203/. The official venue page names and embeds this exact video; YouTube playback was not tested. I have not listened to the audio.",
+    "tradeoffs": [
+      "The Ark lists $29–$40 including processing fees; total outing cost and ticket inventory remain uncertain.",
+      "Thursday, 2026-12-03, 20:00 at The Ark in Ann Arbor, MI. You decide schedule fit.",
+      "All-ages policy is supported by the venue or ticket provider."
+    ],
+    "uncertainties": [
+      "Driving route time and some outing costs are unverified.",
+      "Listening can clarify taste but does not resolve practical unknowns."
+    ],
+    "sourceIds": [
+      "event",
+      "faq"
+    ]
+  },
+  "decision": {
+    "status": "maybe",
+    "feedback": "I like the youtube song and the price is reasonable."
+  }
+}

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="definitions" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:collaboration id="collaboration">
+    <bpmn:participant id="workflow" name="Concert shortlist — one requested search batch" processRef="workflow_process" />
+  </bpmn:collaboration>
+  <bpmn:process id="workflow_process" isExecutable="false">
+    <bpmn:laneSet id="lanes">
+      <bpmn:lane id="lane_human" name="HUMAN operator">
+        <bpmn:flowNodeRef>search_requested</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>set_search</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>review_recommendations</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_agent" name="AI AGENT">
+        <bpmn:flowNodeRef>find_concerts</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>assess_concerts</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_program" name="PROGRAM">
+        <bpmn:flowNodeRef>save_candidates</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>save_results</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>results_saved</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="search_requested" name="Concert search requested">
+      <bpmn:outgoing>to_set_search</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="set_search" name="Choose search dates and preferences">
+      <bpmn:incoming>to_set_search</bpmn:incoming>
+      <bpmn:outgoing>to_find_concerts</bpmn:outgoing>
+      <bpmn:dataOutputAssociation id="set_search_writes_preferences">
+        <bpmn:targetRef>preferences</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:userTask>
+    <bpmn:serviceTask id="find_concerts" name="Find and document concert listings&#10;find-concerts.md">
+      <bpmn:documentation>ps5/skills/find-concerts/SKILL.md</bpmn:documentation>
+      <bpmn:incoming>to_find_concerts</bpmn:incoming>
+      <bpmn:outgoing>to_save_candidates</bpmn:outgoing>
+      <bpmn:property id="find_concerts_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="find_concerts_reads_preferences">
+        <bpmn:sourceRef>preferences</bpmn:sourceRef>
+        <bpmn:targetRef>find_concerts_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="find_concerts_writes_staging">
+        <bpmn:targetRef>staging</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:serviceTask>
+    <bpmn:scriptTask id="save_candidates" name="Validate inputs and calculate known costs&#10;concert.mjs">
+      <bpmn:documentation>ps5/concert.mjs</bpmn:documentation>
+      <bpmn:incoming>to_save_candidates</bpmn:incoming>
+      <bpmn:outgoing>to_assess_concerts</bpmn:outgoing>
+      <bpmn:property id="save_candidates_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="save_candidates_reads_staging">
+        <bpmn:sourceRef>staging</bpmn:sourceRef>
+        <bpmn:targetRef>save_candidates_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="save_candidates_writes_concert_records">
+        <bpmn:targetRef>concert_records</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+      <bpmn:dataOutputAssociation id="save_candidates_writes_staging">
+        <bpmn:targetRef>staging</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:serviceTask id="assess_concerts" name="Assess fit and explain trade-offs&#10;assess-concerts.md">
+      <bpmn:documentation>ps5/skills/assess-concerts/SKILL.md</bpmn:documentation>
+      <bpmn:incoming>to_assess_concerts</bpmn:incoming>
+      <bpmn:outgoing>to_review_recommendations</bpmn:outgoing>
+      <bpmn:property id="assess_concerts_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="assess_concerts_reads_preferences">
+        <bpmn:sourceRef>preferences</bpmn:sourceRef>
+        <bpmn:targetRef>assess_concerts_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="assess_concerts_reads_concert_records">
+        <bpmn:sourceRef>concert_records</bpmn:sourceRef>
+        <bpmn:targetRef>assess_concerts_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="assess_concerts_reads_staging">
+        <bpmn:sourceRef>staging</bpmn:sourceRef>
+        <bpmn:targetRef>assess_concerts_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="assess_concerts_writes_staging">
+        <bpmn:targetRef>staging</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:serviceTask>
+    <bpmn:userTask id="review_recommendations" name="Review recommendations and choose status">
+      <bpmn:incoming>to_review_recommendations</bpmn:incoming>
+      <bpmn:outgoing>to_save_results</bpmn:outgoing>
+      <bpmn:property id="review_recommendations_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="review_recommendations_reads_concert_records">
+        <bpmn:sourceRef>concert_records</bpmn:sourceRef>
+        <bpmn:targetRef>review_recommendations_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="review_recommendations_reads_staging">
+        <bpmn:sourceRef>staging</bpmn:sourceRef>
+        <bpmn:targetRef>review_recommendations_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="review_recommendations_writes_staging">
+        <bpmn:targetRef>staging</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:userTask>
+    <bpmn:scriptTask id="save_results" name="Save assessments and decisions&#10;concert.mjs">
+      <bpmn:documentation>ps5/concert.mjs</bpmn:documentation>
+      <bpmn:incoming>to_save_results</bpmn:incoming>
+      <bpmn:outgoing>to_results_saved</bpmn:outgoing>
+      <bpmn:property id="save_results_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="save_results_reads_staging">
+        <bpmn:sourceRef>staging</bpmn:sourceRef>
+        <bpmn:targetRef>save_results_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="save_results_writes_concert_records">
+        <bpmn:targetRef>concert_records</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:endEvent id="results_saved" name="Concert shortlist saved">
+      <bpmn:incoming>to_results_saved</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="to_set_search" sourceRef="search_requested" targetRef="set_search" />
+    <bpmn:sequenceFlow id="to_find_concerts" sourceRef="set_search" targetRef="find_concerts" />
+    <bpmn:sequenceFlow id="to_save_candidates" sourceRef="find_concerts" targetRef="save_candidates" />
+    <bpmn:sequenceFlow id="to_assess_concerts" sourceRef="save_candidates" targetRef="assess_concerts" />
+    <bpmn:sequenceFlow id="to_review_recommendations" sourceRef="assess_concerts" targetRef="review_recommendations" />
+    <bpmn:sequenceFlow id="to_save_results" sourceRef="review_recommendations" targetRef="save_results" />
+    <bpmn:sequenceFlow id="to_results_saved" sourceRef="save_results" targetRef="results_saved" />
+    <bpmn:dataStoreReference id="preferences" name="Editable profile (profile.json; implemented)" />
+    <bpmn:dataStoreReference id="concert_records" name="Concert records (examples/ and runs/; implemented)" />
+    <bpmn:dataStoreReference id="staging" name="Current batch (staging/; implemented)" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="diagram">
+    <bpmndi:BPMNPlane id="plane" bpmnElement="collaboration">
+      <bpmndi:BPMNShape id="workflow_di" bpmnElement="workflow" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1302" height="630" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="search_requested_di" bpmnElement="search_requested">
+        <dc:Bounds x="240" y="132" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="set_search_di" bpmnElement="set_search">
+        <dc:Bounds x="326" y="110" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="find_concerts_di" bpmnElement="find_concerts">
+        <dc:Bounds x="506" y="320" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="save_candidates_di" bpmnElement="save_candidates">
+        <dc:Bounds x="686" y="530" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="assess_concerts_di" bpmnElement="assess_concerts">
+        <dc:Bounds x="866" y="320" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="review_recommendations_di" bpmnElement="review_recommendations">
+        <dc:Bounds x="1046" y="110" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="save_results_di" bpmnElement="save_results">
+        <dc:Bounds x="1226" y="530" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="results_saved_di" bpmnElement="results_saved">
+        <dc:Bounds x="1376" y="552" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="preferences_di" bpmnElement="preferences">
+        <dc:Bounds x="351" y="215" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="concert_records_di" bpmnElement="concert_records">
+        <dc:Bounds x="711" y="635" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_human_di" bpmnElement="lane_human" isHorizontal="true">
+        <dc:Bounds x="190" y="80" width="1272" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_agent_di" bpmnElement="lane_agent" isHorizontal="true">
+        <dc:Bounds x="190" y="290" width="1272" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_program_di" bpmnElement="lane_program" isHorizontal="true">
+        <dc:Bounds x="190" y="500" width="1272" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="to_set_search_di" bpmnElement="to_set_search">
+        <di:waypoint x="276" y="150" />
+        <di:waypoint x="326" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_find_concerts_di" bpmnElement="to_find_concerts">
+        <di:waypoint x="426" y="150" />
+        <di:waypoint x="466" y="150" />
+        <di:waypoint x="466" y="360" />
+        <di:waypoint x="506" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_save_candidates_di" bpmnElement="to_save_candidates">
+        <di:waypoint x="606" y="360" />
+        <di:waypoint x="646" y="360" />
+        <di:waypoint x="646" y="570" />
+        <di:waypoint x="686" y="570" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_assess_concerts_di" bpmnElement="to_assess_concerts">
+        <di:waypoint x="786" y="570" />
+        <di:waypoint x="826" y="570" />
+        <di:waypoint x="826" y="360" />
+        <di:waypoint x="866" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_review_recommendations_di" bpmnElement="to_review_recommendations">
+        <di:waypoint x="966" y="360" />
+        <di:waypoint x="1006" y="360" />
+        <di:waypoint x="1006" y="150" />
+        <di:waypoint x="1046" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_save_results_di" bpmnElement="to_save_results">
+        <di:waypoint x="1146" y="150" />
+        <di:waypoint x="1186" y="150" />
+        <di:waypoint x="1186" y="570" />
+        <di:waypoint x="1226" y="570" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_results_saved_di" bpmnElement="to_results_saved">
+        <di:waypoint x="1326" y="570" />
+        <di:waypoint x="1376" y="570" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="set_search_writes_preferences_di" bpmnElement="set_search_writes_preferences">
+        <di:waypoint x="376" y="190" />
+        <di:waypoint x="376" y="215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="find_concerts_reads_preferences_di" bpmnElement="find_concerts_reads_preferences">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="506" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_candidates_writes_concert_records_di" bpmnElement="save_candidates_writes_concert_records">
+        <di:waypoint x="736" y="610" />
+        <di:waypoint x="736" y="635" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="assess_concerts_reads_preferences_di" bpmnElement="assess_concerts_reads_preferences">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="866" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="assess_concerts_reads_concert_records_di" bpmnElement="assess_concerts_reads_concert_records">
+        <di:waypoint x="736" y="635" />
+        <di:waypoint x="916" y="400" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="review_recommendations_reads_concert_records_di" bpmnElement="review_recommendations_reads_concert_records">
+        <di:waypoint x="736" y="635" />
+        <di:waypoint x="1096" y="190" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_results_writes_concert_records_di" bpmnElement="save_results_writes_concert_records">
+        <di:waypoint x="1226" y="570" />
+        <di:waypoint x="761" y="660" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="staging_di" bpmnElement="staging">
+        <dc:Bounds x="531" y="425" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="find_concerts_writes_staging_di" bpmnElement="find_concerts_writes_staging">
+        <di:waypoint x="556" y="400" />
+        <di:waypoint x="556" y="425" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_candidates_writes_staging_di" bpmnElement="save_candidates_writes_staging">
+        <di:waypoint x="686" y="570" />
+        <di:waypoint x="581" y="450" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_candidates_reads_staging_di" bpmnElement="save_candidates_reads_staging">
+        <di:waypoint x="581" y="450" />
+        <di:waypoint x="686" y="570" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="assess_concerts_writes_staging_di" bpmnElement="assess_concerts_writes_staging">
+        <di:waypoint x="866" y="360" />
+        <di:waypoint x="581" y="450" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="assess_concerts_reads_staging_di" bpmnElement="assess_concerts_reads_staging">
+        <di:waypoint x="581" y="450" />
+        <di:waypoint x="866" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="review_recommendations_writes_staging_di" bpmnElement="review_recommendations_writes_staging">
+        <di:waypoint x="1046" y="150" />
+        <di:waypoint x="581" y="450" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="review_recommendations_reads_staging_di" bpmnElement="review_recommendations_reads_staging">
+        <di:waypoint x="581" y="450" />
+        <di:waypoint x="1046" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_results_reads_staging_di" bpmnElement="save_results_reads_staging">
+        <di:waypoint x="581" y="450" />
+        <di:waypoint x="1226" y="570" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

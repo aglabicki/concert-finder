@@ -1,0 +1,47 @@
+{
+  "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+  "eventId": "41b1e462350bf00f",
+  "inputHash": "3620d171d8b691a41c454d68a6801bc5b79fbe9d46abdf37ff0188a2b3223bef",
+  "calculated": {
+    "weekday": "Monday",
+    "knownSubtotal": 29,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: No additional processing fee added: the listed ticket price already includes it.",
+      "transport: No route mileage, fuel cost or departure point within Ann Arbor supplied.",
+      "parking: Parking choice and duration unknown; free street spaces after 6 PM are not guaranteed.",
+      "lodging: No overnight plan supplied; not assumed necessary or free.",
+      "Travel unknown: Both origin city and venue are Ann Arbor, but a specific route time has not been verified.",
+      "availability: Ticket seller blocked automated access; current inventory not verified."
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The documented dark cinematic storytelling and roots-oriented alternative rock could appeal to the dramatic side of your Florence + the Machine and Lana Del Rey preferences. This is a tentative stylistic inference, not a claim of identical sound or an audio listening assessment.",
+    "tradeoffs": [
+      "Local Ann Arbor venue; 2026-11-16 (Monday) at 8 PM. You need to decide whether that date works.",
+      "Posted ticket starts at $29 including processing fees, below the $500 ceiling before unresolved outing costs.",
+      "All-ages admission is supported by the venue FAQ."
+    ],
+    "uncertainties": [
+      "Current ticket inventory could not be checked because the seller blocked automated access.",
+      "Driving time and transport/parking costs have not been verified; the known subtotal is not a complete outing total.",
+      "No overnight plan was supplied, so lodging remains unspecified."
+    ],
+    "sourceIds": [
+      "event",
+      "faq"
+    ]
+  },
+  "decision": {
+    "status": "maybe",
+    "feedback": ""
+  }
+}

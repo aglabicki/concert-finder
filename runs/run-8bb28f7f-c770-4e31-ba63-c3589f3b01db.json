@@ -1,0 +1,64 @@
+{
+  "id": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+  "phase": "complete",
+  "startedAt": "2026-11-10T17:00:00.000Z",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "searchLog": [
+    {
+      "query": "Public Ann Arbor and Detroit concert listings November 2026 through February 2027",
+      "sources": [
+        "https://theark.org/events/month/",
+        "https://www.majesticdetroit.com/events"
+      ],
+      "retrievedAt": "2026-11-10T17:38:58Z",
+      "notes": "Early review batch of three distinct verified local listings as implementation plan allows. Not exhaustive; ten completed real inputs remain the eventual target."
+    },
+    {
+      "sources": [
+        "https://theark.org/event/great-lake-swimmers-261112/",
+        "https://theark.org/event/amythyst-kiah-261116/",
+        "https://theark.org/event/bedouine-261205/"
+      ],
+      "notes": "Opened individual venue pages, checked dates, doors vs show times, all-in price ranges and artist descriptions; FAQ verifies all ages. Ticket-provider pages blocked automated access. Route time and outing transport/parking costs not verified; preserved as unknown."
+    }
+  ],
+  "warnings": [],
+  "counts": {
+    "candidates": 3,
+    "uniqueCandidates": 3,
+    "duplicates": 0,
+    "savedInputs": 3,
+    "savedOutputs": 3
+  },
+  "ingestion": {
+    "stagingHash": "fbf06d031e643f07b8a8f619310a4f0bc048e5283a77ccbaa48b14a7b3d02f73",
+    "eventIds": [
+      "91638481adf7e5a4",
+      "41b1e462350bf00f",
+      "25741fabc32019ee"
+    ],
+    "inputHashes": {
+      "91638481adf7e5a4": "5e3a74a756c44867ab6a3a5a8c2cd230b90b67de785c63cf99f3fac6ae228d1b",
+      "41b1e462350bf00f": "3620d171d8b691a41c454d68a6801bc5b79fbe9d46abdf37ff0188a2b3223bef",
+      "25741fabc32019ee": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b"
+    }
+  }
+}

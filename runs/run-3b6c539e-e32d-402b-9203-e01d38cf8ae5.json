@@ -1,0 +1,126 @@
+{
+  "id": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "phase": "complete",
+  "startedAt": "2026-11-11T01:54:56.679Z",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "searchLog": [
+    {
+      "category": "favorite",
+      "subject": "Florence + the Machine",
+      "urls": [
+        "https://www.florenceandthemachine.net/tour/",
+        "https://www.ticketmaster.com/artist/1362337"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Artist tour page inaccessible; Ticketmaster reports zero upcoming concerts; historical Detroit April date outside window.",
+      "exclusionReasons": "Artist tour page inaccessible; Ticketmaster reports zero upcoming concerts; historical Detroit April date outside window."
+    },
+    {
+      "category": "favorite",
+      "subject": "Mt. Joy",
+      "urls": [
+        "https://www.mtjoyband.com/",
+        "https://www.mtjoyband.com/tour",
+        "https://www.ticketmaster.com/mt-joy-tickets/artist/2328939"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Artist tour link redirects without dates; Ticketmaster lists six US events starting April 2027, outside window.",
+      "exclusionReasons": "Artist tour link redirects without dates; Ticketmaster lists six US events starting April 2027, outside window."
+    },
+    {
+      "category": "favorite",
+      "subject": "Lana Del Rey",
+      "urls": [
+        "https://www.lanadelrey.com/"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Official site says no shows currently.",
+      "exclusionReasons": "Official site says no shows currently."
+    },
+    {
+      "category": "larger-venue",
+      "subject": "Little Caesars Arena",
+      "urls": [
+        "https://www.313presents.com/venue/little-caesars-arena"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected The Neighbourhood. SOMBR November 7 is past; sports/circus excluded.",
+      "exclusionReasons": "Selected The Neighbourhood. SOMBR November 7 is past; sports/circus excluded."
+    },
+    {
+      "category": "larger-venue",
+      "subject": "Fox Theatre",
+      "urls": [
+        "https://www.313presents.com/venue/fox-theatre"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected Stevie Wonder December 8 and Little Big Town; other date of same artist omitted for variety. Comedy/theater excluded; Victoria Monet not selected for this limited batch.",
+      "exclusionReasons": "Selected Stevie Wonder December 8 and Little Big Town; other date of same artist omitted for variety. Comedy/theater excluded; Victoria Monet not selected for this limited batch."
+    },
+    {
+      "category": "smaller-venue",
+      "subject": "The Ark",
+      "urls": [
+        "https://theark.org/events/",
+        "https://theark.org/event/jackie-greene-261117/"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected Jackie Greene; previously processed shows omitted. Four-event follow-up requested to reach ten cumulative distinct examples.",
+      "exclusionReasons": "Selected Jackie Greene; previously processed shows omitted. Four-event follow-up requested to reach ten cumulative distinct examples."
+    },
+    {
+      "category": "verification",
+      "subject": "Ticket and route checks",
+      "urls": [
+        "https://www.ticketmaster.com/event/0800644CAC2688E0",
+        "https://www.ticketmaster.com/event/080065261D18D5BC",
+        "https://www.ticketmaster.com/event/080064C5EA9DD19D",
+        "https://mutotix.umich.edu/6822"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Ticketmaster event pages opened but no prices exposed. MUTO returned queue/error. Current inventory and full outing costs remain unknown. Route estimates sourced from Rome2Rio. Not an exhaustive search.",
+      "exclusionReasons": "Ticketmaster event pages opened but no prices exposed. MUTO returned queue/error. Current inventory and full outing costs remain unknown. Route estimates sourced from Rome2Rio. Not an exhaustive search."
+    }
+  ],
+  "warnings": [],
+  "counts": {
+    "candidates": 4,
+    "uniqueCandidates": 4,
+    "duplicates": 0,
+    "savedInputs": 4,
+    "savedOutputs": 4
+  },
+  "ingestion": {
+    "stagingHash": "98d316073980b3138935e354a5fb9a3445349eedbd1d5e051b952e6d71267d8c",
+    "eventIds": [
+      "038c7253357e523e",
+      "19f5c4f2620dcc86",
+      "169f0d4a3a383186",
+      "1d8fb414af4779cb"
+    ],
+    "inputHashes": {
+      "038c7253357e523e": "4d31e61542b80a982feac5ce382c6611ee07fbe8755ad5a77634e04e03e51ce8",
+      "19f5c4f2620dcc86": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+      "169f0d4a3a383186": "29e615b74d5f3b036d0651bf1c4ffc78e2a469ff6e69a9b5f36c0950f475fd06",
+      "1d8fb414af4779cb": "9097632c4a3339ae65bf29e421c860a4febc3509f123dc77f240135c908cb027"
+    }
+  }
+}

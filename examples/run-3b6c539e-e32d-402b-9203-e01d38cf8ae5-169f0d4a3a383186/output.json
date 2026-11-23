@@ -1,0 +1,51 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "169f0d4a3a383186",
+  "inputHash": "29e615b74d5f3b036d0651bf1c4ffc78e2a469ff6e69a9b5f36c0950f475fd06",
+  "calculated": {
+    "weekday": "Friday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "A more exploratory match: the venue emphasizes emotional ballads and storytelling, which may appeal to a Lana listener, but country is not an expressed preference. Larger venue size alone does not establish musical fit. Try Girl Crush: https://www.youtube.com/watch?v=JYZMT8otKdI. Use this established single to decide whether their country direction appeals before considering tickets. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=JYZMT8otKdI (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+    "tradeoffs": [
+      "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+      "One-way driving estimate 44 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+      "Date 2026-11-20 (Friday), show 19:30 America/Detroit; check your own schedule."
+    ],
+    "uncertainties": [
+      "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+      "Transport, parking and lodging plan/cost remain unconfirmed.",
+      "Doors time may change.",
+      "Ticket and fee amounts and age eligibility need checking.",
+      "Route estimate is not a prediction for event-night traffic."
+    ],
+    "sourceIds": [
+      "listing",
+      "route"
+    ]
+  },
+  "decision": {
+    "status": "pass",
+    "feedback": ""
+  }
+}

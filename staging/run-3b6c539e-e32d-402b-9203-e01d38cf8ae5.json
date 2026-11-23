@@ -1,0 +1,866 @@
+{
+  "id": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "phase": "complete",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidates": [
+    {
+      "artist": {
+        "value": "The Neighbourhood",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "Little Caesars Arena",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Detroit, MI",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-11-19",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "19:00",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "18:00",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://www.ticketmaster.com/event/0800644CAC2688E0",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": "Venue advertises on sale; live inventory not verified",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "agePolicy": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Not published in checked sources"
+      },
+      "styleEvidence": {
+        "value": "Alternative rock with a moody aesthetic and genre-blending sound.",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "listing",
+          "url": "https://www.313presents.com/events/detail/the-neighbourhood",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: The Neighbourhood, Little Caesars Arena, 2026-11-19, show 19:00, doors 18:00 local Michigan time. Alternative rock with a moody aesthetic and genre-blending sound. Venue advertises tickets on sale; price not displayed."
+        },
+        {
+          "id": "route",
+          "url": "https://www.rome2rio.com/s/Ann-Arbor/Little-Caesars-Arena",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: car route from Ann Arbor to Little Caesars Arena estimated at 45 minutes one way; event traffic not assessed."
+        }
+      ],
+      "costs": {
+        "ticket": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "fees": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        }
+      },
+      "travel": {
+        "minutes": 45,
+        "mode": "driving",
+        "sourceIds": [
+          "route"
+        ],
+        "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+        "unknownReason": null
+      }
+    },
+    {
+      "artist": {
+        "value": "Stevie Wonder",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "Fox Theatre",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Detroit, MI",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-12-08",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "20:00",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "19:00",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://www.ticketmaster.com/event/080065261D18D5BC",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": "Venue advertises on sale; live inventory not verified",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "agePolicy": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Not published in checked sources"
+      },
+      "styleEvidence": {
+        "value": "Pop and R&B songwriter performing Songs in the Key of Life in full.",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "listing",
+          "url": "https://www.313presents.com/events/detail/stevie-wonder",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+        },
+        {
+          "id": "route",
+          "url": "https://www.rome2rio.com/s/Ann-Arbor/Fox-Theatre-MI-USA",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: car route from Ann Arbor to Fox Theatre estimated at 44 minutes one way; event traffic not assessed."
+        }
+      ],
+      "costs": {
+        "ticket": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "fees": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        }
+      },
+      "travel": {
+        "minutes": 44,
+        "mode": "driving",
+        "sourceIds": [
+          "route"
+        ],
+        "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+        "unknownReason": null
+      }
+    },
+    {
+      "artist": {
+        "value": "Little Big Town",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "Fox Theatre",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Detroit, MI",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-11-20",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "19:30",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "18:30",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://www.ticketmaster.com/event/080064C5EA9DD19D",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": "Venue advertises on sale; live inventory not verified",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "agePolicy": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Not published in checked sources"
+      },
+      "styleEvidence": {
+        "value": "Country group whose new album emphasizes storytelling and emotional ballads.",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "listing",
+          "url": "https://www.313presents.com/events/detail/little-big-town",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: Little Big Town, Fox Theatre, 2026-11-20, show 19:30, doors 18:30 local Michigan time. Country group whose new album emphasizes storytelling and emotional ballads. Venue advertises tickets on sale; price not displayed."
+        },
+        {
+          "id": "route",
+          "url": "https://www.rome2rio.com/s/Ann-Arbor/Fox-Theatre-MI-USA",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: car route from Ann Arbor to Fox Theatre estimated at 44 minutes one way; event traffic not assessed."
+        }
+      ],
+      "costs": {
+        "ticket": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "fees": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        }
+      },
+      "travel": {
+        "minutes": 44,
+        "mode": "driving",
+        "sourceIds": [
+          "route"
+        ],
+        "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+        "unknownReason": null
+      }
+    },
+    {
+      "artist": {
+        "value": "Jackie Greene",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "The Ark",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Ann Arbor, MI",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-11-17",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "20:00",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "19:30",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://mutotix.umich.edu/6822",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Not published in checked sources"
+      },
+      "agePolicy": {
+        "value": "All ages",
+        "sourceIds": [
+          "faq"
+        ],
+        "unknownReason": null
+      },
+      "styleEvidence": {
+        "value": "Americana and roots songwriter with soulful piano ballads and blues guitar.",
+        "sourceIds": [
+          "listing"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "listing",
+          "url": "https://theark.org/event/jackie-greene-261117/",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: Jackie Greene, The Ark, 2026-11-17, show 20:00, doors 19:30 local Michigan time. Americana and roots songwriter with soulful piano ballads and blues guitar. Prices USD 35–46.50 including MUTO processing fees; ticket link provided."
+        },
+        {
+          "id": "faq",
+          "url": "https://theark.org/faq/",
+          "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+          "excerpt": "Paraphrase: admission is open to all ages; attendees aged one year or older require tickets."
+        }
+      ],
+      "costs": {
+        "ticket": {
+          "amount": 35,
+          "currency": "USD",
+          "basis": "lower-bound",
+          "sourceIds": [
+            "listing"
+          ],
+          "assumption": "Lowest published all-in ticket price; range USD 35–46.50.",
+          "unknownReason": null
+        },
+        "fees": {
+          "amount": 0,
+          "currency": "USD",
+          "basis": "exact",
+          "sourceIds": [
+            "listing"
+          ],
+          "assumption": "MUTO processing fees already included in ticket amount; not charged twice.",
+          "unknownReason": null
+        },
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "No verified amount from checked public pages"
+        }
+      },
+      "travel": {
+        "minutes": null,
+        "mode": "driving",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Exact local route time not verified"
+      }
+    }
+  ],
+  "searchLog": [
+    {
+      "category": "favorite",
+      "subject": "Florence + the Machine",
+      "urls": [
+        "https://www.florenceandthemachine.net/tour/",
+        "https://www.ticketmaster.com/artist/1362337"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Artist tour page inaccessible; Ticketmaster reports zero upcoming concerts; historical Detroit April date outside window.",
+      "exclusionReasons": "Artist tour page inaccessible; Ticketmaster reports zero upcoming concerts; historical Detroit April date outside window."
+    },
+    {
+      "category": "favorite",
+      "subject": "Mt. Joy",
+      "urls": [
+        "https://www.mtjoyband.com/",
+        "https://www.mtjoyband.com/tour",
+        "https://www.ticketmaster.com/mt-joy-tickets/artist/2328939"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Artist tour link redirects without dates; Ticketmaster lists six US events starting April 2027, outside window.",
+      "exclusionReasons": "Artist tour link redirects without dates; Ticketmaster lists six US events starting April 2027, outside window."
+    },
+    {
+      "category": "favorite",
+      "subject": "Lana Del Rey",
+      "urls": [
+        "https://www.lanadelrey.com/"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Official site says no shows currently.",
+      "exclusionReasons": "Official site says no shows currently."
+    },
+    {
+      "category": "larger-venue",
+      "subject": "Little Caesars Arena",
+      "urls": [
+        "https://www.313presents.com/venue/little-caesars-arena"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected The Neighbourhood. SOMBR November 7 is past; sports/circus excluded.",
+      "exclusionReasons": "Selected The Neighbourhood. SOMBR November 7 is past; sports/circus excluded."
+    },
+    {
+      "category": "larger-venue",
+      "subject": "Fox Theatre",
+      "urls": [
+        "https://www.313presents.com/venue/fox-theatre"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected Stevie Wonder December 8 and Little Big Town; other date of same artist omitted for variety. Comedy/theater excluded; Victoria Monet not selected for this limited batch.",
+      "exclusionReasons": "Selected Stevie Wonder December 8 and Little Big Town; other date of same artist omitted for variety. Comedy/theater excluded; Victoria Monet not selected for this limited batch."
+    },
+    {
+      "category": "smaller-venue",
+      "subject": "The Ark",
+      "urls": [
+        "https://theark.org/events/",
+        "https://theark.org/event/jackie-greene-261117/"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Selected Jackie Greene; previously processed shows omitted. Four-event follow-up requested to reach ten cumulative distinct examples.",
+      "exclusionReasons": "Selected Jackie Greene; previously processed shows omitted. Four-event follow-up requested to reach ten cumulative distinct examples."
+    },
+    {
+      "category": "verification",
+      "subject": "Ticket and route checks",
+      "urls": [
+        "https://www.ticketmaster.com/event/0800644CAC2688E0",
+        "https://www.ticketmaster.com/event/080065261D18D5BC",
+        "https://www.ticketmaster.com/event/080064C5EA9DD19D",
+        "https://mutotix.umich.edu/6822"
+      ],
+      "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+      "outcome": "Ticketmaster event pages opened but no prices exposed. MUTO returned queue/error. Current inventory and full outing costs remain unknown. Route estimates sourced from Rome2Rio. Not an exhaustive search.",
+      "exclusionReasons": "Ticketmaster event pages opened but no prices exposed. MUTO returned queue/error. Current inventory and full outing costs remain unknown. Route estimates sourced from Rome2Rio. Not an exhaustive search."
+    }
+  ],
+  "records": [
+    {
+      "eventId": "038c7253357e523e",
+      "weekday": "Thursday",
+      "knownSubtotal": 0,
+      "missingCosts": [
+        "ticket",
+        "fees",
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket: No verified amount from checked public pages",
+        "fees: No verified amount from checked public pages",
+        "transport: No verified amount from checked public pages",
+        "parking: No verified amount from checked public pages",
+        "lodging: No verified amount from checked public pages",
+        "Availability needs review: Venue advertises on sale; live inventory not verified",
+        "agePolicy: Not published in checked sources"
+      ]
+    },
+    {
+      "eventId": "19f5c4f2620dcc86",
+      "weekday": "Tuesday",
+      "knownSubtotal": 0,
+      "missingCosts": [
+        "ticket",
+        "fees",
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket: No verified amount from checked public pages",
+        "fees: No verified amount from checked public pages",
+        "transport: No verified amount from checked public pages",
+        "parking: No verified amount from checked public pages",
+        "lodging: No verified amount from checked public pages",
+        "Availability needs review: Venue advertises on sale; live inventory not verified",
+        "agePolicy: Not published in checked sources"
+      ]
+    },
+    {
+      "eventId": "169f0d4a3a383186",
+      "weekday": "Friday",
+      "knownSubtotal": 0,
+      "missingCosts": [
+        "ticket",
+        "fees",
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket: No verified amount from checked public pages",
+        "fees: No verified amount from checked public pages",
+        "transport: No verified amount from checked public pages",
+        "parking: No verified amount from checked public pages",
+        "lodging: No verified amount from checked public pages",
+        "Availability needs review: Venue advertises on sale; live inventory not verified",
+        "agePolicy: Not published in checked sources"
+      ]
+    },
+    {
+      "eventId": "1d8fb414af4779cb",
+      "weekday": "Tuesday",
+      "knownSubtotal": 35,
+      "missingCosts": [
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket is a lower bound; final cost may be higher",
+        "ticket assumes: Lowest published all-in ticket price; range USD 35–46.50.",
+        "fees assumes: MUTO processing fees already included in ticket amount; not charged twice.",
+        "transport: No verified amount from checked public pages",
+        "parking: No verified amount from checked public pages",
+        "lodging: No verified amount from checked public pages",
+        "Travel unknown: Exact local route time not verified",
+        "availability: Not published in checked sources"
+      ]
+    }
+  ],
+  "assessments": {
+    "19f5c4f2620dcc86": {
+      "recommendation": "maybe",
+      "musicFit": "An established-artist discovery with a weaker direct match: expressive pop/R&B songwriting may appeal to the interest in strong vocals suggested by Florence, but the profile does not establish a preference for soul. Try Sir Duke: https://www.youtube.com/watch?v=ETFvmkIA6S4. A song from the album being performed lets you sample the actual focus of this concert. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=ETFvmkIA6S4 (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+      "tradeoffs": [
+        "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+        "One-way driving estimate 44 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+        "Date 2026-12-08 (Tuesday), show 20:00 America/Detroit; check your own schedule."
+      ],
+      "uncertainties": [
+        "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+        "Transport, parking and lodging plan/cost remain unconfirmed.",
+        "Doors time may change.",
+        "Ticket and fee amounts and age eligibility need checking.",
+        "Route estimate is not a prediction for event-night traffic."
+      ],
+      "sourceIds": [
+        "listing",
+        "route"
+      ]
+    },
+    "038c7253357e523e": {
+      "recommendation": "maybe",
+      "musicFit": "The strongest inferred match here: the venue describes moody alternative rock, a plausible connection to Lana Del Rey, with rock appeal for a Mt. Joy listener. Similarity is a judgment, not guaranteed enjoyment. Try Sweater Weather: https://www.youtube.com/watch?v=GCdwKhTtNNw. Their breakthrough song offers a recognizable starting point for deciding whether their sound appeals to you. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=GCdwKhTtNNw (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+      "tradeoffs": [
+        "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+        "One-way driving estimate 45 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+        "Date 2026-11-19 (Thursday), show 19:00 America/Detroit; check your own schedule."
+      ],
+      "uncertainties": [
+        "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+        "Transport, parking and lodging plan/cost remain unconfirmed.",
+        "Doors time may change.",
+        "Ticket and fee amounts and age eligibility need checking.",
+        "Route estimate is not a prediction for event-night traffic."
+      ],
+      "sourceIds": [
+        "listing",
+        "route"
+      ]
+    },
+    "1d8fb414af4779cb": {
+      "recommendation": "maybe",
+      "musicFit": "The venue describes Americana, roots, soulful piano and blues guitar, a plausible roots-oriented discovery for a Mt. Joy listener; this is an inference rather than evidence that you will like it. Try Light Up Your Window: https://www.youtube.com/watch?v=ju-k30jOJv0. The venue selected this track as an introduction to the artist, making it a useful preview. Verified 2026-11-10 America/Detroit using https://theark.org/event/jackie-greene-261117/ (official venue named video embed; playback not checked). I did not listen to the audio.",
+      "tradeoffs": [
+        "Published tickets USD 35–46.50 including processing fees; known subtotal USD 35 is a lower bound, not a total.",
+        "Local Ann Arbor show; exact drive time not verified.",
+        "Date 2026-11-17 (Tuesday), show 20:00 America/Detroit; check your own schedule."
+      ],
+      "uncertainties": [
+        "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+        "Transport, parking and lodging plan/cost remain unconfirmed.",
+        "Doors time may change.",
+        "All ages per venue FAQ; local route still needs checking."
+      ],
+      "sourceIds": [
+        "listing",
+        "faq"
+      ]
+    },
+    "169f0d4a3a383186": {
+      "recommendation": "maybe",
+      "musicFit": "A more exploratory match: the venue emphasizes emotional ballads and storytelling, which may appeal to a Lana listener, but country is not an expressed preference. Larger venue size alone does not establish musical fit. Try Girl Crush: https://www.youtube.com/watch?v=JYZMT8otKdI. Use this established single to decide whether their country direction appeals before considering tickets. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=JYZMT8otKdI (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+      "tradeoffs": [
+        "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+        "One-way driving estimate 44 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+        "Date 2026-11-20 (Friday), show 19:30 America/Detroit; check your own schedule."
+      ],
+      "uncertainties": [
+        "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+        "Transport, parking and lodging plan/cost remain unconfirmed.",
+        "Doors time may change.",
+        "Ticket and fee amounts and age eligibility need checking.",
+        "Route estimate is not a prediction for event-night traffic."
+      ],
+      "sourceIds": [
+        "listing",
+        "route"
+      ]
+    }
+  },
+  "decisions": {
+    "038c7253357e523e": {
+      "status": "interested",
+      "feedback": ""
+    },
+    "19f5c4f2620dcc86": {
+      "status": "interested",
+      "feedback": ""
+    },
+    "169f0d4a3a383186": {
+      "status": "pass",
+      "feedback": ""
+    },
+    "1d8fb414af4779cb": {
+      "status": "interested",
+      "feedback": ""
+    }
+  }
+}

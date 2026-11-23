@@ -1,0 +1,192 @@
+{
+  "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "eventId": "e8362fcfa200b20c",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "S. Carey",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "The Ark",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Ann Arbor, MI",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-12-03",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "20:00",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "19:30",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://mutotix.umich.edu/6777",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Ticket provider waiting room prevented inventory verification."
+    },
+    "agePolicy": {
+      "value": "All ages",
+      "sourceIds": [
+        "faq"
+      ],
+      "unknownReason": null
+    },
+    "styleEvidence": {
+      "value": "Chamber folk with expressive songwriting, voice, piano, guitar and strings; guest Hrishikesh Hirway.",
+      "sourceIds": [
+        "event"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "event",
+        "url": "https://theark.org/event/s-carey-261203/",
+        "retrievedAt": "2026-11-10T21:21:43Z",
+        "excerpt": "Doors Open: 7:30 PM"
+      },
+      {
+        "id": "faq",
+        "url": "https://theark.org/faq/",
+        "retrievedAt": "2026-11-10T21:21:43Z",
+        "excerpt": "The Ark is an all ages venue."
+      }
+    ],
+    "costs": {
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Departure point, mileage and fuel costs unknown."
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Parking choice and duration not supplied."
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Overnight plans not supplied."
+      },
+      "ticket": {
+        "amount": 29,
+        "currency": "USD",
+        "basis": "lower-bound",
+        "sourceIds": [
+          "event"
+        ],
+        "assumption": null,
+        "unknownReason": null
+      },
+      "fees": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "exact",
+        "sourceIds": [
+          "event",
+          "faq"
+        ],
+        "assumption": "The listed all-in ticket price already includes processing fees; no double counting.",
+        "unknownReason": null
+      }
+    },
+    "travel": {
+      "minutes": null,
+      "mode": "driving",
+      "sourceIds": [],
+      "assumption": null,
+      "unknownReason": "Local Ann Arbor venue, but exact departure point and driving route unverified."
+    },
+    "warnings": [
+      "Posted all-in ticket range: $29–$40.",
+      "Timezone mapped from venue city; not an explicit event-page timezone label."
+    ]
+  },
+  "calculated": {
+    "weekday": "Thursday",
+    "knownSubtotal": 29,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: The listed all-in ticket price already includes processing fees; no double counting.",
+      "transport: Departure point, mileage and fuel costs unknown.",
+      "parking: Parking choice and duration not supplied.",
+      "lodging: Overnight plans not supplied.",
+      "Travel unknown: Local Ann Arbor venue, but exact departure point and driving route unverified.",
+      "availability: Ticket provider waiting room prevented inventory verification."
+    ]
+  }
+}

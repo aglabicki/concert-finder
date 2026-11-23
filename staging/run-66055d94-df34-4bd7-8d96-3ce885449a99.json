@@ -1,0 +1,622 @@
+{
+  "id": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "phase": "complete",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidates": [
+    {
+      "artist": {
+        "value": "S. Carey",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "The Ark",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Ann Arbor, MI",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-12-03",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "20:00",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "19:30",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://mutotix.umich.edu/6777",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Ticket provider waiting room prevented inventory verification."
+      },
+      "agePolicy": {
+        "value": "All ages",
+        "sourceIds": [
+          "faq"
+        ],
+        "unknownReason": null
+      },
+      "styleEvidence": {
+        "value": "Chamber folk with expressive songwriting, voice, piano, guitar and strings; guest Hrishikesh Hirway.",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "event",
+          "url": "https://theark.org/event/s-carey-261203/",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "Doors Open: 7:30 PM"
+        },
+        {
+          "id": "faq",
+          "url": "https://theark.org/faq/",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "The Ark is an all ages venue."
+        }
+      ],
+      "costs": {
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Departure point, mileage and fuel costs unknown."
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Parking choice and duration not supplied."
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Overnight plans not supplied."
+        },
+        "ticket": {
+          "amount": 29,
+          "currency": "USD",
+          "basis": "lower-bound",
+          "sourceIds": [
+            "event"
+          ],
+          "assumption": null,
+          "unknownReason": null
+        },
+        "fees": {
+          "amount": 0,
+          "currency": "USD",
+          "basis": "exact",
+          "sourceIds": [
+            "event",
+            "faq"
+          ],
+          "assumption": "The listed all-in ticket price already includes processing fees; no double counting.",
+          "unknownReason": null
+        }
+      },
+      "travel": {
+        "minutes": null,
+        "mode": "driving",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Local Ann Arbor venue, but exact departure point and driving route unverified."
+      },
+      "warnings": [
+        "Posted all-in ticket range: $29–$40.",
+        "Timezone mapped from venue city; not an explicit event-page timezone label."
+      ]
+    },
+    {
+      "artist": {
+        "value": "Joshua Radin",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "The Ark",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Ann Arbor, MI",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-11-15",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "19:30",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "19:00",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://mutotix.umich.edu/6455",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Ticket provider waiting room prevented inventory verification."
+      },
+      "agePolicy": {
+        "value": "All ages",
+        "sourceIds": [
+          "faq"
+        ],
+        "unknownReason": null
+      },
+      "styleEvidence": {
+        "value": "Soul-influenced singer-songwriter music centered on relationships; guest Raye Zaragoza.",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "event",
+          "url": "https://theark.org/event/joshua-radin-261115/",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "Doors Open: 7PM"
+        },
+        {
+          "id": "faq",
+          "url": "https://theark.org/faq/",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "The Ark is an all ages venue."
+        }
+      ],
+      "costs": {
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Departure point, mileage and fuel costs unknown."
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Parking choice and duration not supplied."
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Overnight plans not supplied."
+        },
+        "ticket": {
+          "amount": 40,
+          "currency": "USD",
+          "basis": "lower-bound",
+          "sourceIds": [
+            "event"
+          ],
+          "assumption": null,
+          "unknownReason": null
+        },
+        "fees": {
+          "amount": 0,
+          "currency": "USD",
+          "basis": "exact",
+          "sourceIds": [
+            "event",
+            "faq"
+          ],
+          "assumption": "The listed all-in ticket price already includes processing fees; no double counting.",
+          "unknownReason": null
+        }
+      },
+      "travel": {
+        "minutes": null,
+        "mode": "driving",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Local Ann Arbor venue, but exact departure point and driving route unverified."
+      },
+      "warnings": [
+        "Posted all-in ticket range: $40–$66.50.",
+        "Timezone mapped from venue city; not an explicit event-page timezone label."
+      ]
+    },
+    {
+      "artist": {
+        "value": "Rhye",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "The Majestic Theatre",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "city": {
+        "value": "Detroit, MI",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "date": {
+        "value": "2026-12-06",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "19:00",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "doorsTime": {
+        "value": "19:00",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://www.axs.com/events/1467246/rhye-joy-tour-tickets?skin=majesticdetroit",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": "On sale now; venue listing, checkout inventory not checked",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "agePolicy": {
+        "value": "All ages",
+        "sourceIds": [
+          "tickets"
+        ],
+        "unknownReason": null
+      },
+      "styleEvidence": {
+        "value": "Emotive R&B-influenced songs with intimate vocals and multi-instrumental arrangements.",
+        "sourceIds": [
+          "event"
+        ],
+        "unknownReason": null
+      },
+      "sources": [
+        {
+          "id": "event",
+          "url": "https://www.majesticdetroit.com/events/detail/rhye-joy-tour-1467246",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "On Sale Now"
+        },
+        {
+          "id": "tickets",
+          "url": "https://www.axs.com/events/1467246/rhye-joy-tour-tickets?skin=majesticdetroit",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "Ages: All Ages"
+        },
+        {
+          "id": "parking",
+          "url": "https://www.majesticdetroit.com/plan-your-visit/parking",
+          "retrievedAt": "2026-11-10T21:21:43Z",
+          "excerpt": "Most days parking is free before 5pm."
+        }
+      ],
+      "costs": {
+        "ticket": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Official listing does not display ticket price."
+        },
+        "fees": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Checkout fees not verified."
+        },
+        "transport": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Exact route and fuel costs not verified."
+        },
+        "parking": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Venue lists a lot but no evening price."
+        },
+        "lodging": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "sourceIds": [],
+          "assumption": null,
+          "unknownReason": "Overnight plans not supplied."
+        }
+      },
+      "travel": {
+        "minutes": null,
+        "mode": "driving",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "Search found city-to-city estimates, but not a verified route from the user departure point to the venue."
+      },
+      "warnings": [
+        "Venue lists both doors and event start at 7 PM; actual performance timing should be checked.",
+        "Timezone mapped from Detroit location."
+      ]
+    }
+  ],
+  "searchLog": [
+    {
+      "retrievedAt": "2026-11-10T21:21:43Z",
+      "query": "S. Carey and Joshua Radin The Ark 2026; Rhye Majestic 2026; Ann Arbor to Majestic driving time",
+      "sources": [
+        "https://theark.org/event/s-carey-261203/",
+        "https://theark.org/event/joshua-radin-261115/",
+        "https://www.majesticdetroit.com/events/detail/rhye-joy-tour-1467246"
+      ],
+      "notes": "User requested three new inputs to test the listening-link skill change. Opened each venue page and ticket link; Ark ticket pages blocked by waiting room. AXS accessible but ticket price not displayed. Search found city-to-city driving estimates, not exact venue routes. This is a limited batch, not an exhaustive three-month search."
+    }
+  ],
+  "records": [
+    {
+      "eventId": "e8362fcfa200b20c",
+      "weekday": "Thursday",
+      "knownSubtotal": 29,
+      "missingCosts": [
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket is a lower bound; final cost may be higher",
+        "fees assumes: The listed all-in ticket price already includes processing fees; no double counting.",
+        "transport: Departure point, mileage and fuel costs unknown.",
+        "parking: Parking choice and duration not supplied.",
+        "lodging: Overnight plans not supplied.",
+        "Travel unknown: Local Ann Arbor venue, but exact departure point and driving route unverified.",
+        "availability: Ticket provider waiting room prevented inventory verification."
+      ]
+    },
+    {
+      "eventId": "fe7ce1b7ed814844",
+      "weekday": "Sunday",
+      "knownSubtotal": 40,
+      "missingCosts": [
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket is a lower bound; final cost may be higher",
+        "fees assumes: The listed all-in ticket price already includes processing fees; no double counting.",
+        "transport: Departure point, mileage and fuel costs unknown.",
+        "parking: Parking choice and duration not supplied.",
+        "lodging: Overnight plans not supplied.",
+        "Travel unknown: Local Ann Arbor venue, but exact departure point and driving route unverified.",
+        "availability: Ticket provider waiting room prevented inventory verification."
+      ]
+    },
+    {
+      "eventId": "e3ffd1e1dbf6f101",
+      "weekday": "Sunday",
+      "knownSubtotal": 0,
+      "missingCosts": [
+        "ticket",
+        "fees",
+        "transport",
+        "parking",
+        "lodging"
+      ],
+      "estimatedCosts": [],
+      "violations": [],
+      "uncertainties": [
+        "ticket: Official listing does not display ticket price.",
+        "fees: Checkout fees not verified.",
+        "transport: Exact route and fuel costs not verified.",
+        "parking: Venue lists a lot but no evening price.",
+        "lodging: Overnight plans not supplied.",
+        "Travel unknown: Search found city-to-city estimates, but not a verified route from the user departure point to the venue.",
+        "Availability needs review: On sale now; venue listing, checkout inventory not checked"
+      ]
+    }
+  ],
+  "assessments": {
+    "e8362fcfa200b20c": {
+      "recommendation": "maybe",
+      "musicFit": "Chamber-folk instrumentation and expressive songwriting make this a plausible discovery for the reflective side of your Mt. Joy interest. This is an inference from the venue description, not an audio judgment. Try Watercress (Live at Brorsons Kirke): https://www.youtube.com/watch?v=ZKasbP9n8_A. The venue-selected live performance gives you a concrete introduction to the artist in performance. It is not a promise of the concert setlist. Link verified 2026-11-10 via https://theark.org/event/s-carey-261203/. The official venue page names and embeds this exact video; YouTube playback was not tested. I have not listened to the audio.",
+      "tradeoffs": [
+        "The Ark lists $29–$40 including processing fees; total outing cost and ticket inventory remain uncertain.",
+        "Thursday, 2026-12-03, 20:00 at The Ark in Ann Arbor, MI. You decide schedule fit.",
+        "All-ages policy is supported by the venue or ticket provider."
+      ],
+      "uncertainties": [
+        "Driving route time and some outing costs are unverified.",
+        "Listening can clarify taste but does not resolve practical unknowns."
+      ],
+      "sourceIds": [
+        "event",
+        "faq"
+      ]
+    },
+    "fe7ce1b7ed814844": {
+      "recommendation": "maybe",
+      "musicFit": "The venue describes intimate singer-songwriter music with soul influences and relationship themes. That could suit your interest in emotive songwriting, though the stylistic match to your favorites is less direct. Try My Favorite Memory (Live Performance Video): https://www.youtube.com/watch?v=RPrfSz-h9c8. The venue features this performance from the artist, so it offers a specific sample to test whether the songwriting appeals to you. Link verified 2026-11-10 via https://theark.org/event/joshua-radin-261115/. The official venue page names and embeds this exact video; YouTube playback was not tested. I have not listened to the audio.",
+      "tradeoffs": [
+        "The Ark lists $40–$66.50 including processing fees; total outing cost and ticket inventory remain uncertain.",
+        "Sunday, 2026-11-15, 19:30 at The Ark in Ann Arbor, MI. You decide schedule fit.",
+        "All-ages policy is supported by the venue or ticket provider."
+      ],
+      "uncertainties": [
+        "Driving route time and some outing costs are unverified.",
+        "Listening can clarify taste but does not resolve practical unknowns."
+      ],
+      "sourceIds": [
+        "event",
+        "faq"
+      ]
+    },
+    "e3ffd1e1dbf6f101": {
+      "recommendation": "maybe",
+      "musicFit": "The venue describes intimate, emotive R&B-influenced music. This is a more exploratory recommendation for the atmospheric side of your Lana Del Rey preference, not a close genre match. Try Open: https://www.youtube.com/watch?v=sng_CdAAw8M. The official artist-channel video offers an introduction from the debut album, letting you decide whether this broader stylistic direction works for you. Link verified 2026-11-10 via https://www.youtube.com/watch?v=sng_CdAAw8M. The opened YouTube page title and official-channel search metadata identify Rhye and Open; playback was not tested. I have not listened to the audio.",
+      "tradeoffs": [
+        "The venue lists tickets on sale, but price and full outing costs are unknown; do not interpret the program subtotal of zero known dollars as a free outing.",
+        "Sunday, 2026-12-06, 19:00 at The Majestic Theatre in Detroit, MI. You decide schedule fit.",
+        "All-ages policy is supported by the venue or ticket provider."
+      ],
+      "uncertainties": [
+        "Driving route time and some outing costs are unverified.",
+        "Listening can clarify taste but does not resolve practical unknowns."
+      ],
+      "sourceIds": [
+        "event",
+        "tickets",
+        "parking"
+      ]
+    }
+  },
+  "decisions": {
+    "e8362fcfa200b20c": {
+      "status": "maybe",
+      "feedback": "I like the youtube song and the price is reasonable."
+    },
+    "fe7ce1b7ed814844": {
+      "status": "maybe",
+      "feedback": "Because of the cost increase."
+    },
+    "e3ffd1e1dbf6f101": {
+      "status": "pass",
+      "feedback": "I dont know the price."
+    }
+  }
+}

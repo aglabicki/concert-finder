@@ -1,0 +1,187 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "038c7253357e523e",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "The Neighbourhood",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "Little Caesars Arena",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Detroit, MI",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-11-19",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "19:00",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "18:00",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://www.ticketmaster.com/event/0800644CAC2688E0",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": "Venue advertises on sale; live inventory not verified",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "agePolicy": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Not published in checked sources"
+    },
+    "styleEvidence": {
+      "value": "Alternative rock with a moody aesthetic and genre-blending sound.",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "listing",
+        "url": "https://www.313presents.com/events/detail/the-neighbourhood",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: The Neighbourhood, Little Caesars Arena, 2026-11-19, show 19:00, doors 18:00 local Michigan time. Alternative rock with a moody aesthetic and genre-blending sound. Venue advertises tickets on sale; price not displayed."
+      },
+      {
+        "id": "route",
+        "url": "https://www.rome2rio.com/s/Ann-Arbor/Little-Caesars-Arena",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: car route from Ann Arbor to Little Caesars Arena estimated at 45 minutes one way; event traffic not assessed."
+      }
+    ],
+    "costs": {
+      "ticket": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "fees": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      }
+    },
+    "travel": {
+      "minutes": 45,
+      "mode": "driving",
+      "sourceIds": [
+        "route"
+      ],
+      "assumption": "Generic Ann Arbor origin; route estimate excludes event traffic, parking and exact starting address.",
+      "unknownReason": null
+    }
+  },
+  "calculated": {
+    "weekday": "Thursday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  }
+}

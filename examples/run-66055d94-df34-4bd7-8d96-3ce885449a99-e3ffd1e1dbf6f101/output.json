@@ -1,0 +1,49 @@
+{
+  "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "eventId": "e3ffd1e1dbf6f101",
+  "inputHash": "2cb465b28a66cae308afec38ef482f55e50c570f395f2b70227c2a76ad40368c",
+  "calculated": {
+    "weekday": "Sunday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: Official listing does not display ticket price.",
+      "fees: Checkout fees not verified.",
+      "transport: Exact route and fuel costs not verified.",
+      "parking: Venue lists a lot but no evening price.",
+      "lodging: Overnight plans not supplied.",
+      "Travel unknown: Search found city-to-city estimates, but not a verified route from the user departure point to the venue.",
+      "Availability needs review: On sale now; venue listing, checkout inventory not checked"
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The venue describes intimate, emotive R&B-influenced music. This is a more exploratory recommendation for the atmospheric side of your Lana Del Rey preference, not a close genre match. Try Open: https://www.youtube.com/watch?v=sng_CdAAw8M. The official artist-channel video offers an introduction from the debut album, letting you decide whether this broader stylistic direction works for you. Link verified 2026-11-10 via https://www.youtube.com/watch?v=sng_CdAAw8M. The opened YouTube page title and official-channel search metadata identify Rhye and Open; playback was not tested. I have not listened to the audio.",
+    "tradeoffs": [
+      "The venue lists tickets on sale, but price and full outing costs are unknown; do not interpret the program subtotal of zero known dollars as a free outing.",
+      "Sunday, 2026-12-06, 19:00 at The Majestic Theatre in Detroit, MI. You decide schedule fit.",
+      "All-ages policy is supported by the venue or ticket provider."
+    ],
+    "uncertainties": [
+      "Driving route time and some outing costs are unverified.",
+      "Listening can clarify taste but does not resolve practical unknowns."
+    ],
+    "sourceIds": [
+      "event",
+      "tickets",
+      "parking"
+    ]
+  },
+  "decision": {
+    "status": "pass",
+    "feedback": "I dont know the price."
+  }
+}

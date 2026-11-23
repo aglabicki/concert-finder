@@ -1,0 +1,51 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "19f5c4f2620dcc86",
+  "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+  "calculated": {
+    "weekday": "Tuesday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "An established-artist discovery with a weaker direct match: expressive pop/R&B songwriting may appeal to the interest in strong vocals suggested by Florence, but the profile does not establish a preference for soul. Try Sir Duke: https://www.youtube.com/watch?v=ETFvmkIA6S4. A song from the album being performed lets you sample the actual focus of this concert. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=ETFvmkIA6S4 (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+    "tradeoffs": [
+      "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+      "One-way driving estimate 44 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+      "Date 2026-12-08 (Tuesday), show 20:00 America/Detroit; check your own schedule."
+    ],
+    "uncertainties": [
+      "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+      "Transport, parking and lodging plan/cost remain unconfirmed.",
+      "Doors time may change.",
+      "Ticket and fee amounts and age eligibility need checking.",
+      "Route estimate is not a prediction for event-night traffic."
+    ],
+    "sourceIds": [
+      "listing",
+      "route"
+    ]
+  },
+  "decision": {
+    "status": "interested",
+    "feedback": ""
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+  "eventId": "25741fabc32019ee",
+  "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+  "calculated": {
+    "weekday": "Saturday",
+    "knownSubtotal": 35,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "fees assumes: No additional processing fee added: the listed ticket price already includes it.",
+      "transport: No route mileage, fuel cost or departure point within Ann Arbor supplied.",
+      "parking: Parking choice and duration unknown; free street spaces after 6 PM are not guaranteed.",
+      "lodging: No overnight plan supplied; not assumed necessary or free.",
+      "Travel unknown: Both origin city and venue are Ann Arbor, but a specific route time has not been verified.",
+      "availability: Ticket seller blocked automated access; current inventory not verified."
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The documented intimate, nostalgic folk songwriting and orchestral touches could fit the quieter side of your Lana Del Rey preference. This is a tentative comparison from the description; I have not listened to the embedded audio.",
+    "tradeoffs": [
+      "Local Ann Arbor venue; 2026-12-05 (Saturday) at 8 PM. You need to decide whether that date works.",
+      "Posted ticket starts at $35 including processing fees, below the $500 ceiling before unresolved outing costs.",
+      "All-ages admission is supported by the venue FAQ."
+    ],
+    "uncertainties": [
+      "Current ticket inventory could not be checked because the seller blocked automated access.",
+      "Driving time and transport/parking costs have not been verified; the known subtotal is not a complete outing total.",
+      "No overnight plan was supplied, so lodging remains unspecified."
+    ],
+    "sourceIds": [
+      "event",
+      "faq"
+    ]
+  },
+  "decision": {
+    "status": "maybe",
+    "feedback": ""
+  }
+}

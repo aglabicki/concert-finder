@@ -1,0 +1,188 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "1d8fb414af4779cb",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "candidate": {
+    "artist": {
+      "value": "Jackie Greene",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "venue": {
+      "value": "The Ark",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "city": {
+      "value": "Ann Arbor, MI",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "date": {
+      "value": "2026-11-17",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "showTime": {
+      "value": "20:00",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "doorsTime": {
+      "value": "19:30",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "timezone": {
+      "value": "America/Detroit",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "ticketUrl": {
+      "value": "https://mutotix.umich.edu/6822",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "availability": {
+      "value": null,
+      "sourceIds": [],
+      "unknownReason": "Not published in checked sources"
+    },
+    "agePolicy": {
+      "value": "All ages",
+      "sourceIds": [
+        "faq"
+      ],
+      "unknownReason": null
+    },
+    "styleEvidence": {
+      "value": "Americana and roots songwriter with soulful piano ballads and blues guitar.",
+      "sourceIds": [
+        "listing"
+      ],
+      "unknownReason": null
+    },
+    "sources": [
+      {
+        "id": "listing",
+        "url": "https://theark.org/event/jackie-greene-261117/",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: Jackie Greene, The Ark, 2026-11-17, show 20:00, doors 19:30 local Michigan time. Americana and roots songwriter with soulful piano ballads and blues guitar. Prices USD 35–46.50 including MUTO processing fees; ticket link provided."
+      },
+      {
+        "id": "faq",
+        "url": "https://theark.org/faq/",
+        "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+        "excerpt": "Paraphrase: admission is open to all ages; attendees aged one year or older require tickets."
+      }
+    ],
+    "costs": {
+      "ticket": {
+        "amount": 35,
+        "currency": "USD",
+        "basis": "lower-bound",
+        "sourceIds": [
+          "listing"
+        ],
+        "assumption": "Lowest published all-in ticket price; range USD 35–46.50.",
+        "unknownReason": null
+      },
+      "fees": {
+        "amount": 0,
+        "currency": "USD",
+        "basis": "exact",
+        "sourceIds": [
+          "listing"
+        ],
+        "assumption": "MUTO processing fees already included in ticket amount; not charged twice.",
+        "unknownReason": null
+      },
+      "transport": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "parking": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      },
+      "lodging": {
+        "amount": null,
+        "currency": "USD",
+        "basis": "unknown",
+        "sourceIds": [],
+        "assumption": null,
+        "unknownReason": "No verified amount from checked public pages"
+      }
+    },
+    "travel": {
+      "minutes": null,
+      "mode": "driving",
+      "sourceIds": [],
+      "assumption": null,
+      "unknownReason": "Exact local route time not verified"
+    }
+  },
+  "calculated": {
+    "weekday": "Tuesday",
+    "knownSubtotal": 35,
+    "missingCosts": [
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket is a lower bound; final cost may be higher",
+      "ticket assumes: Lowest published all-in ticket price; range USD 35–46.50.",
+      "fees assumes: MUTO processing fees already included in ticket amount; not charged twice.",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Travel unknown: Exact local route time not verified",
+      "availability: Not published in checked sources"
+    ]
+  }
+}

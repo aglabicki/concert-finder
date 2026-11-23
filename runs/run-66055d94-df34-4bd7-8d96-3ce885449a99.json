@@ -1,0 +1,57 @@
+{
+  "id": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+  "phase": "complete",
+  "startedAt": "2026-11-10T21:21:12.649Z",
+  "profileSnapshot": {
+    "origin": "Ann Arbor, MI",
+    "timezone": "America/Detroit",
+    "travelMode": "driving",
+    "maxOneWayMinutes": 120,
+    "maxOutingCost": 500,
+    "currency": "USD",
+    "favorites": [
+      "Florence + the Machine",
+      "Mt. Joy",
+      "Lana Del Rey"
+    ],
+    "discoverNewArtists": true,
+    "dateRange": null
+  },
+  "dateRange": {
+    "start": "2026-11-10",
+    "end": "2027-02-10"
+  },
+  "searchLog": [
+    {
+      "retrievedAt": "2026-11-10T21:21:43Z",
+      "query": "S. Carey and Joshua Radin The Ark 2026; Rhye Majestic 2026; Ann Arbor to Majestic driving time",
+      "sources": [
+        "https://theark.org/event/s-carey-261203/",
+        "https://theark.org/event/joshua-radin-261115/",
+        "https://www.majesticdetroit.com/events/detail/rhye-joy-tour-1467246"
+      ],
+      "notes": "User requested three new inputs to test the listening-link skill change. Opened each venue page and ticket link; Ark ticket pages blocked by waiting room. AXS accessible but ticket price not displayed. Search found city-to-city driving estimates, not exact venue routes. This is a limited batch, not an exhaustive three-month search."
+    }
+  ],
+  "warnings": [],
+  "counts": {
+    "candidates": 3,
+    "uniqueCandidates": 3,
+    "duplicates": 0,
+    "savedInputs": 3,
+    "savedOutputs": 3
+  },
+  "ingestion": {
+    "stagingHash": "fd03bbcef6655b2e7c73deec87ecb512c8e1e7ddaa00af6dfe15502adda7e2e3",
+    "eventIds": [
+      "e8362fcfa200b20c",
+      "fe7ce1b7ed814844",
+      "e3ffd1e1dbf6f101"
+    ],
+    "inputHashes": {
+      "e8362fcfa200b20c": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+      "fe7ce1b7ed814844": "1695c40b90e0b68275034000d6c645505b171c1ff122a37ee9f7421c97d6d6c0",
+      "e3ffd1e1dbf6f101": "2cb465b28a66cae308afec38ef482f55e50c570f395f2b70227c2a76ad40368c"
+    }
+  }
+}

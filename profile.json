@@ -1,0 +1,11 @@
+{
+  "origin": "Ann Arbor, MI",
+  "timezone": "America/Detroit",
+  "travelMode": "driving",
+  "maxOneWayMinutes": 120,
+  "maxOutingCost": 500,
+  "currency": "USD",
+  "favorites": ["Florence + the Machine", "Mt. Joy", "Lana Del Rey"],
+  "discoverNewArtists": true,
+  "dateRange": null
+}

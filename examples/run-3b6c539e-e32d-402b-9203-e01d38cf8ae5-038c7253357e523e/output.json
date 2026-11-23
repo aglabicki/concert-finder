@@ -1,0 +1,51 @@
+{
+  "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+  "eventId": "038c7253357e523e",
+  "inputHash": "4d31e61542b80a982feac5ce382c6611ee07fbe8755ad5a77634e04e03e51ce8",
+  "calculated": {
+    "weekday": "Thursday",
+    "knownSubtotal": 0,
+    "missingCosts": [
+      "ticket",
+      "fees",
+      "transport",
+      "parking",
+      "lodging"
+    ],
+    "estimatedCosts": [],
+    "violations": [],
+    "uncertainties": [
+      "ticket: No verified amount from checked public pages",
+      "fees: No verified amount from checked public pages",
+      "transport: No verified amount from checked public pages",
+      "parking: No verified amount from checked public pages",
+      "lodging: No verified amount from checked public pages",
+      "Availability needs review: Venue advertises on sale; live inventory not verified",
+      "agePolicy: Not published in checked sources"
+    ]
+  },
+  "assessment": {
+    "recommendation": "maybe",
+    "musicFit": "The strongest inferred match here: the venue describes moody alternative rock, a plausible connection to Lana Del Rey, with rock appeal for a Mt. Joy listener. Similarity is a judgment, not guaranteed enjoyment. Try Sweater Weather: https://www.youtube.com/watch?v=GCdwKhTtNNw. Their breakthrough song offers a recognizable starting point for deciding whether their sound appeals to you. Verified 2026-11-10 America/Detroit using https://www.youtube.com/watch?v=GCdwKhTtNNw (opened video page and checked title/artist metadata; playback not checked). I did not listen to the audio.",
+    "tradeoffs": [
+      "Ticket price unknown. Program subtotal USD 0 means no verified cost components, not a free outing; cannot confirm the USD 500 cap.",
+      "One-way driving estimate 45 minutes from generic Ann Arbor origin; below 120 minutes before event traffic and parking delays.",
+      "Date 2026-11-19 (Thursday), show 19:00 America/Detroit; check your own schedule."
+    ],
+    "uncertainties": [
+      "Current ticket inventory unverified; public purchase pages did not expose bookable inventory.",
+      "Transport, parking and lodging plan/cost remain unconfirmed.",
+      "Doors time may change.",
+      "Ticket and fee amounts and age eligibility need checking.",
+      "Route estimate is not a prediction for event-night traffic."
+    ],
+    "sourceIds": [
+      "listing",
+      "route"
+    ]
+  },
+  "decision": {
+    "status": "interested",
+    "feedback": ""
+  }
+}
