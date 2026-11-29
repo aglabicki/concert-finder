@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="watchlist_definitions" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:collaboration id="watchlist_collaboration">
+    <bpmn:participant id="watchlist" name="Concert watchlist — one requested refresh" processRef="watchlist_process" />
+  </bpmn:collaboration>
+  <bpmn:process id="watchlist_process" isExecutable="false">
+    <bpmn:laneSet id="watchlist_lanes">
+      <bpmn:lane id="watchlist_lane_human" name="HUMAN operator">
+        <bpmn:flowNodeRef>refresh_requested</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>review_changes</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="watchlist_lane_agent" name="AI AGENT">
+        <bpmn:flowNodeRef>check_listings</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="watchlist_lane_program" name="PROGRAM">
+        <bpmn:flowNodeRef>load_watchlist</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>has_shows</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>watchlist_empty</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>compare_observations</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>save_refresh</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>refresh_saved</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="refresh_requested" name="Watchlist refresh requested">
+      <bpmn:outgoing>to_load</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:scriptTask id="load_watchlist" name="Load interested and maybe shows">
+      <bpmn:incoming>to_load</bpmn:incoming>
+      <bpmn:outgoing>to_has_shows</bpmn:outgoing>
+      <bpmn:property id="load_watchlist_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="load_watchlist_reads_saved_choices">
+        <bpmn:sourceRef>saved_choices</bpmn:sourceRef>
+        <bpmn:targetRef>load_watchlist_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="load_watchlist_reads_refresh_history">
+        <bpmn:sourceRef>refresh_history</bpmn:sourceRef>
+        <bpmn:targetRef>load_watchlist_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="load_watchlist_writes_refresh_work">
+        <bpmn:targetRef>refresh_work</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:exclusiveGateway id="has_shows" name="Any shows to check?">
+      <bpmn:incoming>to_has_shows</bpmn:incoming>
+      <bpmn:outgoing>no_shows</bpmn:outgoing>
+      <bpmn:outgoing>yes_shows</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="watchlist_empty" name="No shows need checking">
+      <bpmn:incoming>no_shows</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="check_listings" name="Recheck official listings and record evidence">
+      <bpmn:incoming>yes_shows</bpmn:incoming>
+      <bpmn:outgoing>to_compare</bpmn:outgoing>
+      <bpmn:property id="check_listings_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="check_listings_reads_refresh_work">
+        <bpmn:sourceRef>refresh_work</bpmn:sourceRef>
+        <bpmn:targetRef>check_listings_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="check_listings_writes_refresh_work">
+        <bpmn:targetRef>refresh_work</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:serviceTask>
+    <bpmn:scriptTask id="compare_observations" name="Validate observations and compare changes">
+      <bpmn:incoming>to_compare</bpmn:incoming>
+      <bpmn:outgoing>to_review_changes</bpmn:outgoing>
+      <bpmn:property id="compare_observations_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="compare_observations_reads_refresh_work">
+        <bpmn:sourceRef>refresh_work</bpmn:sourceRef>
+        <bpmn:targetRef>compare_observations_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="compare_observations_reads_refresh_history">
+        <bpmn:sourceRef>refresh_history</bpmn:sourceRef>
+        <bpmn:targetRef>compare_observations_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="compare_observations_writes_refresh_work">
+        <bpmn:targetRef>refresh_work</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:userTask id="review_changes" name="Review changes and verification gaps">
+      <bpmn:incoming>to_review_changes</bpmn:incoming>
+      <bpmn:outgoing>to_save_refresh</bpmn:outgoing>
+      <bpmn:property id="review_changes_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="review_changes_reads_refresh_work">
+        <bpmn:sourceRef>refresh_work</bpmn:sourceRef>
+        <bpmn:targetRef>review_changes_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+    </bpmn:userTask>
+    <bpmn:scriptTask id="save_refresh" name="Save refresh history and report">
+      <bpmn:incoming>to_save_refresh</bpmn:incoming>
+      <bpmn:outgoing>to_refresh_saved</bpmn:outgoing>
+      <bpmn:property id="save_refresh_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="save_refresh_reads_refresh_work">
+        <bpmn:sourceRef>refresh_work</bpmn:sourceRef>
+        <bpmn:targetRef>save_refresh_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="save_refresh_writes_refresh_history">
+        <bpmn:targetRef>refresh_history</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:endEvent id="refresh_saved" name="Watchlist refresh saved">
+      <bpmn:incoming>to_refresh_saved</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="to_load" sourceRef="refresh_requested" targetRef="load_watchlist" />
+    <bpmn:sequenceFlow id="to_has_shows" sourceRef="load_watchlist" targetRef="has_shows" />
+    <bpmn:sequenceFlow id="no_shows" name="no" sourceRef="has_shows" targetRef="watchlist_empty" />
+    <bpmn:sequenceFlow id="yes_shows" name="yes" sourceRef="has_shows" targetRef="check_listings" />
+    <bpmn:sequenceFlow id="to_compare" sourceRef="check_listings" targetRef="compare_observations" />
+    <bpmn:sequenceFlow id="to_review_changes" sourceRef="compare_observations" targetRef="review_changes" />
+    <bpmn:sequenceFlow id="to_save_refresh" sourceRef="review_changes" targetRef="save_refresh" />
+    <bpmn:sequenceFlow id="to_refresh_saved" sourceRef="save_refresh" targetRef="refresh_saved" />
+    <bpmn:dataStoreReference id="saved_choices" name="Completed concert evidence (examples/ and runs/)" />
+    <bpmn:dataStoreReference id="refresh_work" name="Refresh workspace (watchlist/; proposed)" />
+    <bpmn:dataStoreReference id="refresh_history" name="Refresh history and reports (watchlist/; proposed)" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="diagram">
+    <bpmndi:BPMNPlane id="plane" bpmnElement="watchlist_collaboration">
+      <bpmndi:BPMNShape id="watchlist_di" bpmnElement="watchlist" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1252" height="490" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="refresh_requested_di" bpmnElement="refresh_requested">
+        <dc:Bounds x="240" y="132" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="load_watchlist_di" bpmnElement="load_watchlist">
+        <dc:Bounds x="356" y="390" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="has_shows_di" bpmnElement="has_shows">
+        <dc:Bounds x="506" y="405" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="426" y="382" width="90" height="28" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="watchlist_empty_di" bpmnElement="watchlist_empty">
+        <dc:Bounds x="606" y="412" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="check_listings_di" bpmnElement="check_listings">
+        <dc:Bounds x="636" y="250" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="compare_observations_di" bpmnElement="compare_observations">
+        <dc:Bounds x="816" y="390" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="review_changes_di" bpmnElement="review_changes">
+        <dc:Bounds x="996" y="110" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="save_refresh_di" bpmnElement="save_refresh">
+        <dc:Bounds x="1176" y="390" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="refresh_saved_di" bpmnElement="refresh_saved">
+        <dc:Bounds x="1326" y="412" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="saved_choices_di" bpmnElement="saved_choices">
+        <dc:Bounds x="381" y="495" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="refresh_work_di" bpmnElement="refresh_work">
+        <dc:Bounds x="451" y="495" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="refresh_history_di" bpmnElement="refresh_history">
+        <dc:Bounds x="521" y="495" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="watchlist_lane_human_di" bpmnElement="watchlist_lane_human" isHorizontal="true">
+        <dc:Bounds x="190" y="80" width="1222" height="140" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="watchlist_lane_agent_di" bpmnElement="watchlist_lane_agent" isHorizontal="true">
+        <dc:Bounds x="190" y="220" width="1222" height="140" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="watchlist_lane_program_di" bpmnElement="watchlist_lane_program" isHorizontal="true">
+        <dc:Bounds x="190" y="360" width="1222" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="to_load_di" bpmnElement="to_load">
+        <di:waypoint x="276" y="150" />
+        <di:waypoint x="316" y="150" />
+        <di:waypoint x="316" y="430" />
+        <di:waypoint x="356" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_has_shows_di" bpmnElement="to_has_shows">
+        <di:waypoint x="456" y="430" />
+        <di:waypoint x="506" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="no_shows_di" bpmnElement="no_shows">
+        <di:waypoint x="556" y="430" />
+        <di:waypoint x="606" y="430" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="562" y="412" width="14" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="yes_shows_di" bpmnElement="yes_shows">
+        <di:waypoint x="531" y="405" />
+        <di:waypoint x="531" y="290" />
+        <di:waypoint x="636" y="290" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="537" y="387" width="20" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_compare_di" bpmnElement="to_compare">
+        <di:waypoint x="736" y="290" />
+        <di:waypoint x="776" y="290" />
+        <di:waypoint x="776" y="430" />
+        <di:waypoint x="816" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_review_changes_di" bpmnElement="to_review_changes">
+        <di:waypoint x="916" y="430" />
+        <di:waypoint x="956" y="430" />
+        <di:waypoint x="956" y="150" />
+        <di:waypoint x="996" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_save_refresh_di" bpmnElement="to_save_refresh">
+        <di:waypoint x="1096" y="150" />
+        <di:waypoint x="1136" y="150" />
+        <di:waypoint x="1136" y="430" />
+        <di:waypoint x="1176" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_refresh_saved_di" bpmnElement="to_refresh_saved">
+        <di:waypoint x="1276" y="430" />
+        <di:waypoint x="1326" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_watchlist_writes_refresh_work_di" bpmnElement="load_watchlist_writes_refresh_work">
+        <di:waypoint x="406" y="470" />
+        <di:waypoint x="476" y="495" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_watchlist_reads_saved_choices_di" bpmnElement="load_watchlist_reads_saved_choices">
+        <di:waypoint x="406" y="495" />
+        <di:waypoint x="406" y="470" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_watchlist_reads_refresh_history_di" bpmnElement="load_watchlist_reads_refresh_history">
+        <di:waypoint x="521" y="520" />
+        <di:waypoint x="456" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="check_listings_writes_refresh_work_di" bpmnElement="check_listings_writes_refresh_work">
+        <di:waypoint x="686" y="330" />
+        <di:waypoint x="476" y="495" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="check_listings_reads_refresh_work_di" bpmnElement="check_listings_reads_refresh_work">
+        <di:waypoint x="476" y="495" />
+        <di:waypoint x="686" y="330" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="compare_observations_writes_refresh_work_di" bpmnElement="compare_observations_writes_refresh_work">
+        <di:waypoint x="816" y="430" />
+        <di:waypoint x="501" y="520" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="compare_observations_reads_refresh_work_di" bpmnElement="compare_observations_reads_refresh_work">
+        <di:waypoint x="501" y="520" />
+        <di:waypoint x="816" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="compare_observations_reads_refresh_history_di" bpmnElement="compare_observations_reads_refresh_history">
+        <di:waypoint x="571" y="520" />
+        <di:waypoint x="816" y="430" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="review_changes_reads_refresh_work_di" bpmnElement="review_changes_reads_refresh_work">
+        <di:waypoint x="501" y="520" />
+        <di:waypoint x="996" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_refresh_writes_refresh_history_di" bpmnElement="save_refresh_writes_refresh_history">
+        <di:waypoint x="1176" y="430" />
+        <di:waypoint x="571" y="520" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_refresh_reads_refresh_work_di" bpmnElement="save_refresh_reads_refresh_work">
+        <di:waypoint x="501" y="520" />
+        <di:waypoint x="1176" y="430" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
