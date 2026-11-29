@@ -4,6 +4,7 @@
     <bpmn:participant id="watchlist" name="Concert watchlist — one requested refresh" processRef="watchlist_process" />
   </bpmn:collaboration>
   <bpmn:process id="watchlist_process" isExecutable="false">
+    <bpmn:documentation>Round 1 design: docs/superpowers/specs/2026-11-29-concert-watchlist-design.md. One requested refresh of interested/maybe concerts; preserve original evidence and save reviewed observations separately.</bpmn:documentation>
     <bpmn:laneSet id="watchlist_lanes">
       <bpmn:lane id="watchlist_lane_human" name="HUMAN operator">
         <bpmn:flowNodeRef>refresh_requested</bpmn:flowNodeRef>
