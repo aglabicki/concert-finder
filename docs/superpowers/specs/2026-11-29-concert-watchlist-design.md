@@ -51,8 +51,9 @@ old search records would lose the history needed to explain changes.
    immutable refresh snapshot and Markdown report under `watchlist/`.
 8. **PROGRAM — Watchlist refresh saved:** report the saved paths and success.
 
-The draft diagram intentionally has no implementation bindings yet. The plan
-will name the files and add their paths to the corresponding steps.
+The implementation plan binds the program steps to `watchlist.mjs` and the
+agent step to `skills/refresh-watchlist/SKILL.md`. These paths are marked planned
+until implementation; the human review remains a human step.
 
 ## Selection and stable identity
 

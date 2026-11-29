@@ -25,7 +25,8 @@
     <bpmn:startEvent id="refresh_requested" name="Watchlist refresh requested">
       <bpmn:outgoing>to_load</bpmn:outgoing>
     </bpmn:startEvent>
-    <bpmn:scriptTask id="load_watchlist" name="Load interested and maybe shows">
+    <bpmn:scriptTask id="load_watchlist" name="Load interested and maybe shows&#10;watchlist.mjs">
+      <bpmn:documentation>watchlist.mjs</bpmn:documentation>
       <bpmn:incoming>to_load</bpmn:incoming>
       <bpmn:outgoing>to_has_shows</bpmn:outgoing>
       <bpmn:property id="load_watchlist_input" name="__targetRef_placeholder" />
@@ -49,7 +50,8 @@
     <bpmn:endEvent id="watchlist_empty" name="No shows need checking">
       <bpmn:incoming>no_shows</bpmn:incoming>
     </bpmn:endEvent>
-    <bpmn:serviceTask id="check_listings" name="Recheck official listings and record evidence">
+    <bpmn:serviceTask id="check_listings" name="Recheck official listings and record evidence&#10;refresh-watchlist.md">
+      <bpmn:documentation>skills/refresh-watchlist/SKILL.md</bpmn:documentation>
       <bpmn:incoming>yes_shows</bpmn:incoming>
       <bpmn:outgoing>to_compare</bpmn:outgoing>
       <bpmn:property id="check_listings_input" name="__targetRef_placeholder" />
@@ -61,7 +63,8 @@
         <bpmn:targetRef>refresh_work</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:serviceTask>
-    <bpmn:scriptTask id="compare_observations" name="Validate observations and compare changes">
+    <bpmn:scriptTask id="compare_observations" name="Validate observations and compare changes&#10;watchlist.mjs">
+      <bpmn:documentation>watchlist.mjs</bpmn:documentation>
       <bpmn:incoming>to_compare</bpmn:incoming>
       <bpmn:outgoing>to_review_changes</bpmn:outgoing>
       <bpmn:property id="compare_observations_input" name="__targetRef_placeholder" />
@@ -86,7 +89,8 @@
         <bpmn:targetRef>review_changes_input</bpmn:targetRef>
       </bpmn:dataInputAssociation>
     </bpmn:userTask>
-    <bpmn:scriptTask id="save_refresh" name="Save refresh history and report">
+    <bpmn:scriptTask id="save_refresh" name="Save refresh history and report&#10;watchlist.mjs">
+      <bpmn:documentation>watchlist.mjs</bpmn:documentation>
       <bpmn:incoming>to_save_refresh</bpmn:incoming>
       <bpmn:outgoing>to_refresh_saved</bpmn:outgoing>
       <bpmn:property id="save_refresh_input" name="__targetRef_placeholder" />
