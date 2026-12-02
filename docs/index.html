@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Concert Finder: a local, source-backed workflow for finding concerts, rechecking a watchlist, and planning an outing.">
   <title>Concert Finder · SI 212 Final Project</title>
-  <link rel="stylesheet" href="report.css">
+  <link rel="stylesheet" href="report.css?v=96a4aa3007ae">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to report</a>
@@ -21,20 +21,30 @@
       <div class="hero-copy">
         <div class="eyebrow">SI 212 · Final project · Local workflow</div>
         <h1>Find your show.<br><span>Plan your night.</span></h1>
-        <p class="hero-lead">Good music deserves a good plan.</p>
         <p>Discover concerts, keep an eye on the ones you love, and work out the whole outing—with sources, estimates, and unknowns clearly marked.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#featured">Explore a real outing</a><a class="button button-secondary" href="#workflow">See how it works</a></div>
+        <div class="hero-actions"><a class="button button-primary" href="#featured">View an outing plan</a><a class="button button-secondary" href="#workflow">See how it works</a></div>
         <div class="workflow-track" aria-label="Workflow stages"><span>Discover</span><span>Watch</span><span>Plan</span></div>
         <p class="hero-caption">A workflow you run with your agent. This page is its public project report.</p>
       </div>
       <aside class="outing-card" id="featured" aria-labelledby="featured-title">
-        <div class="concert-cover">
-          <div class="record-art" aria-hidden="true"><span></span></div>
-          <div class="cover-top"><span class="cover-label">From the watchlist</span><span class="date-stamp">SAT <strong>05</strong> DEC 2026</span></div>
-          <div class="cover-title"><span class="eyebrow">The Ark · Ann Arbor, MI</span><h2 id="featured-title">Bedouine</h2><p>December 5 · 8:00 PM · America/Detroit</p></div>
+        <div class="ticket-caption"><span>A plan from the watchlist</span><span>Saved December 2, 2026</span></div>
+        <div class="event-ticket">
+          <div class="ticket-face">
+            <div class="ticket-print-top"><span>Concert Finder</span><span>Outing plan</span></div>
+            <p class="ticket-venue">The Ark <span>Ann Arbor, Michigan</span></p>
+            <h2 id="featured-title">Bedouine</h2>
+            <div class="ticket-date"><span>Saturday, December 5, 2026</span><strong>8:00 PM</strong></div>
+            <div class="ticket-fineprint"><span>America/Detroit</span><strong>Not valid for entry</strong></div>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="stub-label">OUTING<br>PLAN</span>
+            <div class="stub-date"><strong>05</strong><span>DEC 2026</span></div>
+            <span class="stub-time">8:00 PM</span>
+            <div class="stub-ref"><span>PLAN REF.</span><strong>76EF7B57</strong></div>
+          </div>
         </div>
         <div class="ticket-body">
-          <div class="ticket-meta"><span>Approved plan · saved Dec 2, 2026</span><span class="pill">Maybe</span></div>
+          <div class="ticket-meta"><span>Your outing, at a glance</span><span>Watchlist: maybe</span></div>
           <div class="outing-times"><div><span>Suggested departure</span><strong>7:15 <small>PM</small></strong></div><div><span>Travel estimate</span><strong>15 <small>min</small></strong></div><div><span>Arrival buffer</span><strong>30 <small>min</small></strong></div></div>
           <div class="cost-preview"><div><span>Ticket <small>Advertised minimum · fees included</small></span><strong>$35</strong></div><div><span>Food <small>Your estimate</small></span><strong>$20</strong></div><div class="subtotal"><span>Planning subtotal</span><strong>$55<small> / person</small></strong></div></div>
           <p class="unknown-note"><strong>Still unknown:</strong> transport, parking, lodging, and live ticket inventory. The subtotal is incomplete.</p>
