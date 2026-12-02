@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="outing_definitions" targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:collaboration id="outing_collaboration">
+    <bpmn:participant id="outing" name="Concert outing planner — one requested plan" processRef="outing_process" />
+  </bpmn:collaboration>
+  <bpmn:process id="outing_process" isExecutable="false">
+    <bpmn:documentation>Round 2 design: docs/superpowers/specs/2026-12-02-outing-planner-design.md. Preview is calculated in memory; human approval covers its exact content. Missing costs stay unknown. Cancelled or postponed shows withhold an active calendar.</bpmn:documentation>
+    <bpmn:laneSet id="outing_lanes">
+      <bpmn:lane id="outing_lane_human" name="HUMAN operator">
+        <bpmn:flowNodeRef>outing_requested</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>choose_outing</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>review_outing</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="outing_lane_agent" name="AI AGENT">
+        <bpmn:flowNodeRef>research_outing</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="outing_lane_program" name="PROGRAM">
+        <bpmn:flowNodeRef>load_outing</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>calculate_outing</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>calendar_eligible</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>save_outing_calendar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>save_outing_report</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>outing_saved</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>outing_report_only</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="outing_requested" name="Outing plan requested">
+      <bpmn:outgoing>to_choose</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="choose_outing" name="Choose concert and spending assumptions">
+      <bpmn:incoming>to_choose</bpmn:incoming>
+      <bpmn:outgoing>to_load_outing</bpmn:outgoing>
+      <bpmn:dataOutputAssociation id="choose_outing_writes_outing_requests">
+        <bpmn:targetRef>outing_requests</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:userTask>
+    <bpmn:scriptTask id="load_outing" name="Load concert facts and watchlist status">
+      <bpmn:incoming>to_load_outing</bpmn:incoming>
+      <bpmn:outgoing>to_research_outing</bpmn:outgoing>
+      <bpmn:property id="load_outing_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="load_outing_reads_outing_discovery">
+        <bpmn:sourceRef>outing_discovery</bpmn:sourceRef>
+        <bpmn:targetRef>load_outing_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="load_outing_reads_outing_watchlist">
+        <bpmn:sourceRef>outing_watchlist</bpmn:sourceRef>
+        <bpmn:targetRef>load_outing_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataInputAssociation id="load_outing_reads_outing_requests">
+        <bpmn:sourceRef>outing_requests</bpmn:sourceRef>
+        <bpmn:targetRef>load_outing_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="load_outing_writes_outing_requests">
+        <bpmn:targetRef>outing_requests</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:serviceTask id="research_outing" name="Check performance status and practical costs">
+      <bpmn:incoming>to_research_outing</bpmn:incoming>
+      <bpmn:outgoing>to_calculate_outing</bpmn:outgoing>
+      <bpmn:property id="research_outing_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="research_outing_reads_outing_requests">
+        <bpmn:sourceRef>outing_requests</bpmn:sourceRef>
+        <bpmn:targetRef>research_outing_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="research_outing_writes_outing_requests">
+        <bpmn:targetRef>outing_requests</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:serviceTask>
+    <bpmn:scriptTask id="calculate_outing" name="Calculate costs, timing and export eligibility">
+      <bpmn:incoming>to_calculate_outing</bpmn:incoming>
+      <bpmn:outgoing>to_review_outing</bpmn:outgoing>
+      <bpmn:property id="calculate_outing_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="calculate_outing_reads_outing_requests">
+        <bpmn:sourceRef>outing_requests</bpmn:sourceRef>
+        <bpmn:targetRef>calculate_outing_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:userTask id="review_outing" name="Review preview and approve exact version">
+      <bpmn:incoming>to_review_outing</bpmn:incoming>
+      <bpmn:outgoing>to_calendar_eligible</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="calendar_eligible" name="Safe for active calendar?">
+      <bpmn:incoming>to_calendar_eligible</bpmn:incoming>
+      <bpmn:outgoing>calendar_yes</bpmn:outgoing>
+      <bpmn:outgoing>calendar_no</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:scriptTask id="save_outing_calendar" name="Save report and tentative calendar">
+      <bpmn:incoming>calendar_yes</bpmn:incoming>
+      <bpmn:outgoing>to_outing_saved</bpmn:outgoing>
+      <bpmn:property id="save_outing_calendar_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="save_outing_calendar_reads_outing_requests">
+        <bpmn:sourceRef>outing_requests</bpmn:sourceRef>
+        <bpmn:targetRef>save_outing_calendar_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="save_outing_calendar_writes_outing_plans">
+        <bpmn:targetRef>outing_plans</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:scriptTask id="save_outing_report" name="Save report with export warning">
+      <bpmn:incoming>calendar_no</bpmn:incoming>
+      <bpmn:outgoing>to_report_only</bpmn:outgoing>
+      <bpmn:property id="save_outing_report_input" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="save_outing_report_reads_outing_requests">
+        <bpmn:sourceRef>outing_requests</bpmn:sourceRef>
+        <bpmn:targetRef>save_outing_report_input</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="save_outing_report_writes_outing_plans">
+        <bpmn:targetRef>outing_plans</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
+    </bpmn:scriptTask>
+    <bpmn:endEvent id="outing_saved" name="Report and calendar saved">
+      <bpmn:incoming>to_outing_saved</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:endEvent id="outing_report_only" name="Report saved without calendar">
+      <bpmn:incoming>to_report_only</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="to_choose" sourceRef="outing_requested" targetRef="choose_outing" />
+    <bpmn:sequenceFlow id="to_load_outing" sourceRef="choose_outing" targetRef="load_outing" />
+    <bpmn:sequenceFlow id="to_research_outing" sourceRef="load_outing" targetRef="research_outing" />
+    <bpmn:sequenceFlow id="to_calculate_outing" sourceRef="research_outing" targetRef="calculate_outing" />
+    <bpmn:sequenceFlow id="to_review_outing" sourceRef="calculate_outing" targetRef="review_outing" />
+    <bpmn:sequenceFlow id="to_calendar_eligible" sourceRef="review_outing" targetRef="calendar_eligible" />
+    <bpmn:sequenceFlow id="calendar_yes" name="yes" sourceRef="calendar_eligible" targetRef="save_outing_calendar" />
+    <bpmn:sequenceFlow id="calendar_no" name="no" sourceRef="calendar_eligible" targetRef="save_outing_report" />
+    <bpmn:sequenceFlow id="to_outing_saved" sourceRef="save_outing_calendar" targetRef="outing_saved" />
+    <bpmn:sequenceFlow id="to_report_only" sourceRef="save_outing_report" targetRef="outing_report_only" />
+    <bpmn:dataStoreReference id="outing_discovery" name="Completed discovery evidence (examples/ and runs/)" />
+    <bpmn:dataStoreReference id="outing_watchlist" name="Saved watchlist history (watchlist/history/)" />
+    <bpmn:dataStoreReference id="outing_requests" name="Editable planner requests (outings/requests/)" />
+    <bpmn:dataStoreReference id="outing_plans" name="Approved plans (outings/plans/)" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="diagram">
+    <bpmndi:BPMNPlane id="plane" bpmnElement="outing_collaboration">
+      <bpmndi:BPMNShape id="outing_di" bpmnElement="outing" isHorizontal="true">
+        <dc:Bounds x="160" y="80" width="1501" height="625" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_requested_di" bpmnElement="outing_requested">
+        <dc:Bounds x="240" y="132" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="choose_outing_di" bpmnElement="choose_outing">
+        <dc:Bounds x="326" y="110" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="load_outing_di" bpmnElement="load_outing">
+        <dc:Bounds x="506" y="460" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="research_outing_di" bpmnElement="research_outing">
+        <dc:Bounds x="686" y="320" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="calculate_outing_di" bpmnElement="calculate_outing">
+        <dc:Bounds x="866" y="460" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="review_outing_di" bpmnElement="review_outing">
+        <dc:Bounds x="1046" y="110" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="calendar_eligible_di" bpmnElement="calendar_eligible">
+        <dc:Bounds x="1226" y="475" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1146" y="452" width="90" height="28" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="save_outing_calendar_di" bpmnElement="save_outing_calendar">
+        <dc:Bounds x="1326" y="460" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="save_outing_report_di" bpmnElement="save_outing_report">
+        <dc:Bounds x="1326" y="600" width="100" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_saved_di" bpmnElement="outing_saved">
+        <dc:Bounds x="1476" y="482" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_report_only_di" bpmnElement="outing_report_only">
+        <dc:Bounds x="1476" y="622" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_discovery_di" bpmnElement="outing_discovery">
+        <dc:Bounds x="531" y="565" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_watchlist_di" bpmnElement="outing_watchlist">
+        <dc:Bounds x="601" y="565" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_requests_di" bpmnElement="outing_requests">
+        <dc:Bounds x="351" y="215" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_plans_di" bpmnElement="outing_plans">
+        <dc:Bounds x="1561" y="565" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_lane_human_di" bpmnElement="outing_lane_human" isHorizontal="true">
+        <dc:Bounds x="190" y="80" width="1471" height="210" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_lane_agent_di" bpmnElement="outing_lane_agent" isHorizontal="true">
+        <dc:Bounds x="190" y="290" width="1471" height="140" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="outing_lane_program_di" bpmnElement="outing_lane_program" isHorizontal="true">
+        <dc:Bounds x="190" y="430" width="1471" height="275" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="to_choose_di" bpmnElement="to_choose">
+        <di:waypoint x="276" y="150" />
+        <di:waypoint x="326" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_load_outing_di" bpmnElement="to_load_outing">
+        <di:waypoint x="426" y="150" />
+        <di:waypoint x="466" y="150" />
+        <di:waypoint x="466" y="500" />
+        <di:waypoint x="506" y="500" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_research_outing_di" bpmnElement="to_research_outing">
+        <di:waypoint x="606" y="500" />
+        <di:waypoint x="646" y="500" />
+        <di:waypoint x="646" y="360" />
+        <di:waypoint x="686" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_calculate_outing_di" bpmnElement="to_calculate_outing">
+        <di:waypoint x="786" y="360" />
+        <di:waypoint x="826" y="360" />
+        <di:waypoint x="826" y="500" />
+        <di:waypoint x="866" y="500" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_review_outing_di" bpmnElement="to_review_outing">
+        <di:waypoint x="966" y="500" />
+        <di:waypoint x="1006" y="500" />
+        <di:waypoint x="1006" y="150" />
+        <di:waypoint x="1046" y="150" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_calendar_eligible_di" bpmnElement="to_calendar_eligible">
+        <di:waypoint x="1146" y="150" />
+        <di:waypoint x="1251" y="150" />
+        <di:waypoint x="1251" y="475" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="calendar_yes_di" bpmnElement="calendar_yes">
+        <di:waypoint x="1276" y="500" />
+        <di:waypoint x="1326" y="500" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1282" y="482" width="20" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="calendar_no_di" bpmnElement="calendar_no">
+        <di:waypoint x="1251" y="525" />
+        <di:waypoint x="1251" y="640" />
+        <di:waypoint x="1326" y="640" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1257" y="529" width="14" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_outing_saved_di" bpmnElement="to_outing_saved">
+        <di:waypoint x="1426" y="500" />
+        <di:waypoint x="1476" y="500" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="to_report_only_di" bpmnElement="to_report_only">
+        <di:waypoint x="1426" y="640" />
+        <di:waypoint x="1476" y="640" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="choose_outing_writes_outing_requests_di" bpmnElement="choose_outing_writes_outing_requests">
+        <di:waypoint x="376" y="190" />
+        <di:waypoint x="376" y="215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_outing_writes_outing_requests_di" bpmnElement="load_outing_writes_outing_requests">
+        <di:waypoint x="556" y="460" />
+        <di:waypoint x="376" y="265" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_outing_reads_outing_discovery_di" bpmnElement="load_outing_reads_outing_discovery">
+        <di:waypoint x="556" y="565" />
+        <di:waypoint x="556" y="540" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_outing_reads_outing_watchlist_di" bpmnElement="load_outing_reads_outing_watchlist">
+        <di:waypoint x="626" y="565" />
+        <di:waypoint x="556" y="540" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="load_outing_reads_outing_requests_di" bpmnElement="load_outing_reads_outing_requests">
+        <di:waypoint x="376" y="265" />
+        <di:waypoint x="556" y="460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="research_outing_writes_outing_requests_di" bpmnElement="research_outing_writes_outing_requests">
+        <di:waypoint x="686" y="360" />
+        <di:waypoint x="401" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="research_outing_reads_outing_requests_di" bpmnElement="research_outing_reads_outing_requests">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="686" y="360" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="calculate_outing_reads_outing_requests_di" bpmnElement="calculate_outing_reads_outing_requests">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="866" y="500" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_outing_calendar_writes_outing_plans_di" bpmnElement="save_outing_calendar_writes_outing_plans">
+        <di:waypoint x="1426" y="500" />
+        <di:waypoint x="1561" y="590" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_outing_calendar_reads_outing_requests_di" bpmnElement="save_outing_calendar_reads_outing_requests">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="1326" y="500" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_outing_report_writes_outing_plans_di" bpmnElement="save_outing_report_writes_outing_plans">
+        <di:waypoint x="1426" y="640" />
+        <di:waypoint x="1561" y="590" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="save_outing_report_reads_outing_requests_di" bpmnElement="save_outing_report_reads_outing_requests">
+        <di:waypoint x="401" y="240" />
+        <di:waypoint x="1326" y="640" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
