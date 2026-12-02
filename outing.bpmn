@@ -34,7 +34,8 @@
         <bpmn:targetRef>outing_requests</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:userTask>
-    <bpmn:scriptTask id="load_outing" name="Load concert facts and watchlist status">
+    <bpmn:scriptTask id="load_outing" name="Load concert facts and watchlist status&#10;outing.mjs">
+      <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>to_load_outing</bpmn:incoming>
       <bpmn:outgoing>to_research_outing</bpmn:outgoing>
       <bpmn:property id="load_outing_input" name="__targetRef_placeholder" />
@@ -54,7 +55,8 @@
         <bpmn:targetRef>outing_requests</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:scriptTask>
-    <bpmn:serviceTask id="research_outing" name="Check performance status and practical costs">
+    <bpmn:serviceTask id="research_outing" name="Check performance status and practical costs&#10;plan-outing.md">
+      <bpmn:documentation>skills/plan-outing/SKILL.md</bpmn:documentation>
       <bpmn:incoming>to_research_outing</bpmn:incoming>
       <bpmn:outgoing>to_calculate_outing</bpmn:outgoing>
       <bpmn:property id="research_outing_input" name="__targetRef_placeholder" />
@@ -66,7 +68,8 @@
         <bpmn:targetRef>outing_requests</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:serviceTask>
-    <bpmn:scriptTask id="calculate_outing" name="Calculate costs, timing and export eligibility">
+    <bpmn:scriptTask id="calculate_outing" name="Calculate costs, timing and export eligibility&#10;outing.mjs">
+      <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>to_calculate_outing</bpmn:incoming>
       <bpmn:outgoing>to_review_outing</bpmn:outgoing>
       <bpmn:property id="calculate_outing_input" name="__targetRef_placeholder" />
@@ -84,7 +87,8 @@
       <bpmn:outgoing>calendar_yes</bpmn:outgoing>
       <bpmn:outgoing>calendar_no</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:scriptTask id="save_outing_calendar" name="Save report and tentative calendar">
+    <bpmn:scriptTask id="save_outing_calendar" name="Save report and tentative calendar&#10;outing.mjs">
+      <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>calendar_yes</bpmn:incoming>
       <bpmn:outgoing>to_outing_saved</bpmn:outgoing>
       <bpmn:property id="save_outing_calendar_input" name="__targetRef_placeholder" />
@@ -96,7 +100,8 @@
         <bpmn:targetRef>outing_plans</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:scriptTask>
-    <bpmn:scriptTask id="save_outing_report" name="Save report with export warning">
+    <bpmn:scriptTask id="save_outing_report" name="Save report with export warning&#10;outing.mjs">
+      <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>calendar_no</bpmn:incoming>
       <bpmn:outgoing>to_report_only</bpmn:outgoing>
       <bpmn:property id="save_outing_report_input" name="__targetRef_placeholder" />

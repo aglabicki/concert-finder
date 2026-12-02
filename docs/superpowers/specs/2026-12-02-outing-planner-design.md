@@ -51,7 +51,8 @@ Data stores drawn in the diagram: completed discovery evidence (`examples/`
 and `runs/`), saved watchlist history (`watchlist/history/`), editable planner
 requests (`outings/requests/`), and approved plans (`outings/plans/`). Program
 calculations may be held in memory; an extra persistent draft store is not
-required. Implementation bindings will be added when the plan names the files.
+required. The plan binds program steps to `outing.mjs` and research to
+`skills/plan-outing/SKILL.md`; those paths remain planned until implemented.
 
 ## Costs: the central user experience
 
