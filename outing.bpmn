@@ -34,7 +34,7 @@
         <bpmn:targetRef>outing_requests</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:userTask>
-    <bpmn:scriptTask id="load_outing" name="Load concert facts and watchlist status&#10;outing.mjs">
+    <bpmn:scriptTask id="load_outing" name="Inspect concert and initialize request&#10;outing.mjs">
       <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>to_load_outing</bpmn:incoming>
       <bpmn:outgoing>to_research_outing</bpmn:outgoing>
@@ -68,7 +68,7 @@
         <bpmn:targetRef>outing_requests</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:serviceTask>
-    <bpmn:scriptTask id="calculate_outing" name="Calculate costs, timing and export eligibility&#10;outing.mjs">
+    <bpmn:scriptTask id="calculate_outing" name="Preview costs, timing and eligibility&#10;outing.mjs">
       <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>to_calculate_outing</bpmn:incoming>
       <bpmn:outgoing>to_review_outing</bpmn:outgoing>
@@ -87,7 +87,7 @@
       <bpmn:outgoing>calendar_yes</bpmn:outgoing>
       <bpmn:outgoing>calendar_no</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:scriptTask id="save_outing_calendar" name="Save report and tentative calendar&#10;outing.mjs">
+    <bpmn:scriptTask id="save_outing_calendar" name="Export approved report and calendar&#10;outing.mjs">
       <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>calendar_yes</bpmn:incoming>
       <bpmn:outgoing>to_outing_saved</bpmn:outgoing>
@@ -100,7 +100,7 @@
         <bpmn:targetRef>outing_plans</bpmn:targetRef>
       </bpmn:dataOutputAssociation>
     </bpmn:scriptTask>
-    <bpmn:scriptTask id="save_outing_report" name="Save report with export warning&#10;outing.mjs">
+    <bpmn:scriptTask id="save_outing_report" name="Export approved warning report&#10;outing.mjs">
       <bpmn:documentation>outing.mjs</bpmn:documentation>
       <bpmn:incoming>calendar_no</bpmn:incoming>
       <bpmn:outgoing>to_report_only</bpmn:outgoing>

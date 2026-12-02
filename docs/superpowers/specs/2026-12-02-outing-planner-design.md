@@ -51,8 +51,10 @@ Data stores drawn in the diagram: completed discovery evidence (`examples/`
 and `runs/`), saved watchlist history (`watchlist/history/`), editable planner
 requests (`outings/requests/`), and approved plans (`outings/plans/`). Program
 calculations may be held in memory; an extra persistent draft store is not
-required. The plan binds program steps to `outing.mjs` and research to
-`skills/plan-outing/SKILL.md`; those paths remain planned until implemented.
+required. Program steps are implemented by `outing.mjs`: `inspect`/`init` load
+and seed the request, `preview` calculates the reviewed version, and `export`
+saves the exactly approved bundle. Research follows `skills/plan-outing/SKILL.md`.
+Human review remains a human task; `show` reads the verified saved report.
 
 ## Costs: the central user experience
 

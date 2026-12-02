@@ -7,3 +7,5 @@
 node_modules/
 /watchlist/.command-lock
 /watchlist/**/*.tmp
+/outings/.command-lock
+/outings/**/*.tmp

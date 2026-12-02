@@ -16,7 +16,8 @@ to the last day of the end month. Set `dateRange` to `{"start":"YYYY-MM-DD",
 
 Discovery requires browser/search access in the agent's host session. The Node
 program neither searches the web nor calls an LLM. No purchases, account login,
-messages, calendar integration or background scheduling are included.
+messages, calendar-account access or background scheduling are included. The
+outing planner below can export a tentative calendar file for manual import.
 
 ## How to run
 
@@ -169,3 +170,53 @@ describes file ownership, exact JSON, and recovery. [Watchlist format](WATCHLIST
 [Workflow diagram](watchlist.bpmn) ·
 [Design spec](docs/superpowers/specs/2026-11-29-concert-watchlist-design.md) ·
 [Implementation plan](docs/superpowers/plans/2026-11-29-concert-watchlist.md)
+
+## Round 2 — Concert Outing Planner
+
+Turn one saved interested/maybe show into a reviewed per-person outing plan.
+It provides four outputs: a cost breakdown including food and parking, a suggested
+departure when timing/travel are known, a tentative downloadable calendar event
+when eligible, and prominent cancellation/postponement warnings. Unknown costs
+stay unknown; advertised minimums remain minimums. The subtotal never promises
+a checkout price. Cancelled, postponed and past shows export a warning report
+with the calendar and departure withheld.
+
+```sh
+node outing.mjs inspect WATCH_KEY
+node outing.mjs init WATCH_KEY
+node outing.mjs preview REQUEST_ID
+```
+
+Use the original event ID as WATCH_KEY. `inspect` exposes saved context and source
+IDs; `init` returns an editable request path and unique REQUEST_ID. Ask the agent
+to follow [the outing research skill](skills/plan-outing/SKILL.md) for that request.
+Supply personal food/parking/transport/travel assumptions or leave them unknown.
+Saved discovery/watchlist evidence stays read-only. Only request research and
+assumption fields are editable; see [the format guide](OUTING_FORMAT.md).
+
+Read the complete preview, assumptions, source dates and warnings. Explicitly
+approve its displayed preview hash before running the export command. Corrections
+require a fresh preview and approval; a declined preview may remain a draft.
+
+```sh
+node outing.mjs export REQUEST_ID APPROVED_HASH
+node outing.mjs show PLAN_HASH
+```
+
+PLAN_HASH is the approved preview hash. Export prints JSON with absolute saved
+paths under `outings/plans/<hash>/`: `plan.json`, `report.md`, eligible `event.ics`,
+and the completion receipt. Preview/show print complete Markdown; inspect/init
+also print JSON. The CLI resolves the project from its own location regardless
+of the shell's working directory, with exact argument counts and nonzero errors.
+Retry an interrupted export using the same ID/hash; preserve conflicting partial
+evidence and follow the format guide's recovery steps.
+
+Open an eligible `event.ics` in your calendar application and review/import it
+manually. Its default two-hour block is an editable assumption, not a verified
+concert end. No tickets are purchased, calendar accounts accessed or invitations
+sent. Review personal information before committing real requests/exports.
+
+[Workflow diagram](outing.bpmn) · [Outing format](OUTING_FORMAT.md) ·
+[Research skill](skills/plan-outing/SKILL.md) ·
+[Design spec](docs/superpowers/specs/2026-12-02-outing-planner-design.md) ·
+[Implementation plan](docs/superpowers/plans/2026-12-02-outing-planner.md)
