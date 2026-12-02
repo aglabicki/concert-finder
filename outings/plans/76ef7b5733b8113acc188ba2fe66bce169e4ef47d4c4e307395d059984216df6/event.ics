@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Concert Finder//Outing Planner//EN
+BEGIN:VEVENT
+UID:b0a976247ea28d7bc9d5dd75927f5e0b3f2143ec3f8efee2a941cfe5cc5577ee@concer
+ t-finder
+DTSTAMP:20261202T205835Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+STATUS:TENTATIVE
+SUMMARY:Bedouine
+LOCATION:The Ark
+URL:https://mutotix.umich.edu/6609
+DESCRIPTION:Tentative outing. This calendar entry does not reserve tickets 
+ or confirm attendance.\nShow time: 2026-12-05 20:00 America/Detroit.\nSugg
+ ested departure: 2026-12-05 19:15 America/Detroit (UTC-05:00).\nSourced su
+ btotal per person: USD 35.00.\nEstimated subtotal per person: USD 20.00.\n
+ Planning subtotal per person: USD 55.00.\nUnknown costs: transport\, parki
+ ng\, lodging.\nAdvertised minimum costs: ticket.\nThe cost breakdown is in
+ complete.\nTicket inventory is unknown.\nThe 120-minute calendar block is 
+ a planning assumption. The concert end time is unverified.\nBudget per per
+ son — USD 500.00.\nIncomplete planning subtotal. Unknown costs or advert
+ ised minimums leave the final amount open.\nFinal checkout charges may dif
+ fer.\nticket — advertised minimum · USD 35.00 · category unknown\, fee
+ s included · research-venue (retrieved 2026-12-02T20:59:01.872Z\; outing 
+ research 2026-12-02T21:00:41.791Z)\nfees — included in ticket · researc
+ h-venue (retrieved 2026-12-02T20:59:01.872Z\; outing research 2026-12-02T2
+ 1:00:41.791Z)\ntransport — unknown · No transport amount supplied for t
+ his outing.\nparking — unknown · No parking amount supplied for this ou
+ ting.\nfood — estimate · USD 20.00 · User supplied a USD 20 per-person
+  food allowance for this local-show demonstration.\nlodging — unknown ·
+  No lodging amount supplied for this outing.\nTravel — 15 minutes. User 
+ supplied a 15-minute one-way travel estimate for this local-show demonstra
+ tion. No live traffic used.\nArrival buffer assumption — 30 minutes. Ori
+ gin timezone — America/Detroit.\nCalendar duration assumption — 120 mi
+ nutes. Concert end time is unverified.\nTravel planning uses no live traff
+ ic. This plan does not purchase or reserve tickets or confirm attendance.\
+ nOuting event check 2026-12-02T21:00:41.791Z — verified. The original of
+ ficial event URL identifies Bedouine at The Ark on December 5\, 2026\, mat
+ ching the saved performance.\nAttempted URLs — https://theark.org/event/
+ bedouine-261205/\, https://theark.org/venue/the-ark/\, https://mutotix.umi
+ ch.edu/6609\nCurrent availability unverified — Official structured data 
+ advertises inStock\, but the ticket provider could not be opened to verify
+  live inventory.. Prior known facts are retained.\nSaved watchlist check 2
+ 026-12-02T19:37:46Z — verified.\ndate — 2026-12-05\; outing check 2026
+ -12-02T21:00:41.791Z\; research-venue\nshowTime — 20:00\; outing check 2
+ 026-12-02T21:00:41.791Z\; research-venue\ntimezone — America/Detroit\; o
+ uting check 2026-12-02T21:00:41.791Z\; research-venue\nvenue — The Ark\;
+  outing check 2026-12-02T21:00:41.791Z\; research-venue\nticketUrl — htt
+ ps://mutotix.umich.edu/6609\; outing check 2026-12-02T21:00:41.791Z\; rese
+ arch-venue\navailability — unknown (Ticket seller blocked automated acce
+ ss\; current inventory not verified.)\; discovery started 2026-11-10T17:00
+ :00.000Z\nprice — USD 35.00 (lower-bound\, category unknown\, fees inclu
+ ded)\; outing check 2026-12-02T21:00:41.791Z\; research-venue
+END:VEVENT
+END:VCALENDAR

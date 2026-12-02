@@ -1,0 +1,153 @@
+{
+  "costs": {
+    "fees": {
+      "amount": null,
+      "currency": "USD",
+      "basis": "included",
+      "sourceIds": [
+        "research-venue"
+      ],
+      "assumption": null,
+      "unknownReason": null
+    },
+    "food": {
+      "amount": 20,
+      "currency": "USD",
+      "basis": "estimate",
+      "sourceIds": [],
+      "assumption": "User supplied a USD 20 per-person food allowance for this local-show demonstration.",
+      "unknownReason": null
+    },
+    "lodging": {
+      "amount": null,
+      "assumption": null,
+      "basis": "unknown",
+      "currency": "USD",
+      "sourceIds": [],
+      "unknownReason": "No lodging amount supplied for this outing."
+    },
+    "parking": {
+      "amount": null,
+      "assumption": null,
+      "basis": "unknown",
+      "currency": "USD",
+      "sourceIds": [],
+      "unknownReason": "No parking amount supplied for this outing."
+    },
+    "ticket": {
+      "amount": 35,
+      "currency": "USD",
+      "basis": "lower-bound",
+      "sourceIds": [
+        "research-venue"
+      ],
+      "assumption": null,
+      "unknownReason": null
+    },
+    "transport": {
+      "amount": null,
+      "assumption": null,
+      "basis": "unknown",
+      "currency": "USD",
+      "sourceIds": [],
+      "unknownReason": "No transport amount supplied for this outing."
+    }
+  },
+  "createdAt": "2026-12-02T20:58:35.499Z",
+  "eventConfirmation": null,
+  "id": "outing-76ec9831-676d-44f7-bb36-7dcbdb420ad7",
+  "observation": {
+    "watchKey": "25741fabc32019ee",
+    "checkedAt": "2026-12-02T21:00:41.791Z",
+    "outcome": "verified",
+    "attemptedUrls": [
+      "https://theark.org/event/bedouine-261205/",
+      "https://theark.org/venue/the-ark/",
+      "https://mutotix.umich.edu/6609"
+    ],
+    "identity": {
+      "explanation": "The original official event URL identifies Bedouine at The Ark on December 5, 2026, matching the saved performance.",
+      "sourceIds": [
+        "venue"
+      ]
+    },
+    "fields": {
+      "date": {
+        "value": "2026-12-05",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      },
+      "showTime": {
+        "value": "20:00",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      },
+      "timezone": {
+        "value": "America/Detroit",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      },
+      "venue": {
+        "value": "The Ark",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      },
+      "ticketUrl": {
+        "value": "https://mutotix.umich.edu/6609",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      },
+      "availability": {
+        "value": null,
+        "sourceIds": [],
+        "unknownReason": "Official structured data advertises inStock, but the ticket provider could not be opened to verify live inventory."
+      },
+      "price": {
+        "amount": 35,
+        "currency": "USD",
+        "basis": "lower-bound",
+        "category": null,
+        "fees": "included",
+        "sourceIds": [
+          "venue"
+        ],
+        "unknownReason": null
+      }
+    },
+    "sources": [
+      {
+        "id": "venue",
+        "url": "https://theark.org/event/bedouine-261205/",
+        "retrievedAt": "2026-12-02T20:59:01.872Z",
+        "excerpt": "Paraphrase: Bedouine at The Ark, December 5, 2026 at 8pm; USD 35–46.50 with online/phone processing fees included. Structured startDate is 2026-12-05T20:00:00-05:00 and its calendar link names America/Detroit. The ticket link is MUTO /6609; live inventory could not be verified."
+      }
+    ],
+    "reason": null
+  },
+  "settings": {
+    "budget": 500,
+    "bufferMinutes": 30,
+    "currency": "USD",
+    "durationMinutes": 120,
+    "originTimezone": "America/Detroit"
+  },
+  "sources": [],
+  "travel": {
+    "minutes": 15,
+    "sourceIds": [],
+    "assumption": "User supplied a 15-minute one-way travel estimate for this local-show demonstration. No live traffic used.",
+    "unknownReason": null
+  },
+  "version": 1,
+  "watchKey": "25741fabc32019ee"
+}
