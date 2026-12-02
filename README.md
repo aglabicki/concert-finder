@@ -20,22 +20,22 @@ messages, calendar integration or background scheduling are included.
 
 ## How to run
 
-Use Node.js 22 or later; no npm packages are required. From the repository root:
+Use Node.js 22 or later. No npm packages are required. Run these commands from
+the repository root.
 
 ```sh
-cd ps5
 node --test tests/*.test.mjs
 node concert.mjs start
 ```
 
 Review/edit `profile.json` before starting. `start` returns a unique run ID and a
 profile/date-window snapshot. Copy the returned run ID wherever `RUN_ID` appears
-below. Commands resolve data relative to `concert.mjs`, regardless of your working
-directory; the commands below assume you are in `ps5`.
+below. Commands resolve data relative to `concert.mjs`, even when you invoke it
+from another directory.
 
-Ask your agent: “Follow `ps5/skills/find-concerts/SKILL.md` for run RUN_ID. Read its
+Ask your agent to “Follow `skills/find-concerts/SKILL.md` for run RUN_ID. Read its
 captured preferences, discover real events, and write only candidates and searchLog
-in its staging file using `ps5/DATA_FORMAT.md`. Then ingest the batch.” This aims
+in its staging file using `DATA_FORMAT.md`. Then ingest the batch.” This aims
 for ten distinct events but records fewer or zero honestly.
 
 ```sh
@@ -44,9 +44,9 @@ node concert.mjs ingest RUN_ID
 
 Ingest validates the whole batch, retains the first candidate for each event ID,
 logs duplicate/conflict warnings, saves immutable inputs and calculates facts.
-Zero results complete immediately. Otherwise ask: “Follow
-`ps5/skills/assess-concerts/SKILL.md` for run RUN_ID. Read the saved inputs, write
-only assessments in staging using `ps5/DATA_FORMAT.md`, and present the review.
+Zero results complete immediately. Otherwise ask your agent to “Follow
+`skills/assess-concerts/SKILL.md` for run RUN_ID. Read the saved inputs, write
+only assessments in staging using `DATA_FORMAT.md`, and present the review.
 Wait for my explicit decisions.”
 
 ```sh
@@ -100,8 +100,8 @@ coordinate cooperating commands; they do not enforce OS permissions on agents.
 
 ## Where its data lives
 
-All paths below are inside `ps5`. See [DATA_FORMAT.md](DATA_FORMAT.md) for exact
-fields, evidence rules, ownership and a clearly synthetic documentation example.
+All paths below are relative to the repository root. For exact fields, evidence
+rules, ownership and a synthetic example, see [DATA_FORMAT.md](DATA_FORMAT.md).
 
 | Location | Contents and owner |
 | --- | --- |
@@ -118,5 +118,54 @@ examples in documentation/tests only. Three completed real discovery batches con
 ten distinct concert inputs and their outputs, including agent assessments and
 human decisions. The later batches exercise the listening-link and broader-search
 skill changes. Unknown prices and other missing facts remain explicit in the evidence.
-The workflow is shown in `workflow.bpmn`; its design and
-implementation bindings are in `docs/superpowers/specs/2026-11-10-concert-shortlist-design.md`.
+`workflow.bpmn` shows the discovery workflow and its implementation bindings. The
+original design is in `docs/superpowers/specs/2026-11-10-concert-shortlist-design.md`.
+
+## Round 1 — Concert Watchlist
+
+On request, recheck upcoming shows you marked `interested` or `maybe` in completed
+concert searches. The watchlist uses your latest decision for each event ID and
+compares new observations with the most recent known facts. Each report shows
+changes and verification gaps with source links and timestamps.
+
+From the concert-finder project root, use Node.js 22 or later. Run
+`node watchlist.mjs status` to find any active refresh and resume its ID. If
+there is no active refresh, start one.
+
+```sh
+node watchlist.mjs start
+```
+
+Copy the refresh ID for the commands below. An `empty` refresh has no eligible
+shows and needs no further steps. The CLI resolves all data relative to the project
+containing `watchlist.mjs`, even when invoked from another working directory.
+
+Ask your agent to follow the refresh skill for that ID. The agent supplies search
+or browser access and records observations in the returned workspace. The Node
+program does not browse or call an LLM. [Refresh skill](skills/refresh-watchlist/SKILL.md)
+
+```sh
+node watchlist.mjs review REFRESH_ID
+```
+
+Read the complete Markdown report and its draft hash. If you want a correction,
+have the agent update the observations and run `review` again. Explicitly approve
+the displayed draft before you or the agent run the following commands. `finish`
+saves the approved refresh and returns the report path. `show` prints the saved
+Markdown.
+
+```sh
+node watchlist.mjs approve REFRESH_ID DRAFT_HASH
+node watchlist.mjs finish REFRESH_ID
+node watchlist.mjs show REFRESH_ID
+```
+
+To cancel before the completion receipt is published, use
+`node watchlist.mjs stop REFRESH_ID "Reason"`. For an interrupted save, retry
+`finish` with the same ID. Refresh workspaces and approved history live under
+`watchlist/`. Review evidence before committing a real refresh. The format guide
+describes file ownership, exact JSON, and recovery. [Watchlist format](WATCHLIST_FORMAT.md)
+
+[Workflow diagram](watchlist.bpmn) ·
+[Design spec](docs/superpowers/specs/2026-11-29-concert-watchlist-design.md) ·
+[Implementation plan](docs/superpowers/plans/2026-11-29-concert-watchlist.md)

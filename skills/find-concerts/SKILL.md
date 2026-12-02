@@ -5,12 +5,12 @@ description: Find and document real concert listings for one manually requested 
 
 # Find concerts
 
-Implemented local workflow. Use `ps5/concert.mjs` and the exact schema in
-`ps5/DATA_FORMAT.md`; commands below assume the working directory is `ps5`.
+Use `concert.mjs` and the exact schema in `DATA_FORMAT.md`. Run the commands below
+from the repository root.
 
 ## Inputs and scope
 
-Before starting, read ps5/profile.json and the current run request. Use
+Before starting, read `profile.json` and the current run request. Use
 `node concert.mjs status` to identify an active run, or `node concert.mjs start`
 to create one (optional `--date YYYY-MM-DD`). The program captures the profile
 and resolves the inclusive interval through three calendar months later unless
@@ -61,7 +61,7 @@ examples, skills or unrelated files. Do not run a second batch concurrently.
    costs. Label estimates and record their source or user-supplied assumption.
    A starting ticket price is a lower bound. Missing fees, parking or travel
    expenses remain unknown, never zero. Do not infer driving time from distance.
-5. Write structured candidate records and source logs to ps5/staging/<run-id>.json.
+5. Write structured candidate records and source logs to `staging/<run-id>.json`.
    Each factual field must have supporting evidence or an explicit unknown reason.
    Include only relevant public information; do not collect private account data.
 6. Run `node concert.mjs ingest RUN_ID` for validation, duplicate removal,
@@ -69,7 +69,7 @@ examples, skills or unrelated files. Do not run a second batch concurrently.
    only candidates and searchLog during discovery, following DATA_FORMAT.md.
    Once ingestion begins saving evidence, preserve that discovery payload exactly
    on retry. A zero-result ingest completes the run; otherwise hand off to
-   `ps5/skills/assess-concerts/SKILL.md`. For an abandoned/failed search, use
+   `skills/assess-concerts/SKILL.md`. For an abandoned/failed search, use
    `node concert.mjs stop RUN_ID failed "Reason"` (or cancelled for cancellation),
    and confirm the program reports that terminal state.
 

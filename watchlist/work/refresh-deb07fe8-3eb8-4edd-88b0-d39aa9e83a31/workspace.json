@@ -1,0 +1,876 @@
+{
+  "snapshot": {
+    "id": "refresh-deb07fe8-3eb8-4edd-88b0-d39aa9e83a31",
+    "startedAt": "2026-12-02T19:34:09.987Z",
+    "items": [
+      {
+        "watchKey": "25741fabc32019ee",
+        "artist": "Bedouine",
+        "decision": {
+          "status": "maybe",
+          "feedback": ""
+        },
+        "original": {
+          "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+          "eventId": "25741fabc32019ee",
+          "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+          "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+          "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+          "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+        },
+        "baseline": {
+          "date": {
+            "fact": {
+              "value": "2026-12-05",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "showTime": {
+            "fact": {
+              "value": "20:00",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "timezone": {
+            "fact": {
+              "value": "America/Detroit",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "venue": {
+            "fact": {
+              "value": "The Ark",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "ticketUrl": {
+            "fact": {
+              "value": "https://mutotix.umich.edu/6609",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "availability": {
+            "fact": {
+              "value": null,
+              "sourceIds": [],
+              "unknownReason": "Ticket seller blocked automated access; current inventory not verified."
+            },
+            "sources": [],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          },
+          "price": {
+            "fact": {
+              "amount": 35,
+              "currency": "USD",
+              "basis": "lower-bound",
+              "category": null,
+              "fees": "unknown",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/bedouine-261205/",
+                "retrievedAt": "2026-11-10T17:38:58Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T17:00:00.000Z",
+            "origin": {
+              "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+              "eventId": "25741fabc32019ee",
+              "inputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/input.json",
+              "outputPath": "examples/run-8bb28f7f-c770-4e31-ba63-c3589f3b01db-25741fabc32019ee/output.json",
+              "inputHash": "008e36934b51805e3087ec9a1366092ee5b0904930b8638848f4539df99d394b",
+              "outputHash": "bc14cbcb6240b8e1167597ca0c823c6ad407bccaf42fad3af8b5f5a76eaaee27"
+            }
+          }
+        },
+        "lastVerifiedAt": null,
+        "lastAttemptAt": null
+      },
+      {
+        "watchKey": "e8362fcfa200b20c",
+        "artist": "S. Carey",
+        "decision": {
+          "status": "maybe",
+          "feedback": "I like the youtube song and the price is reasonable."
+        },
+        "original": {
+          "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+          "eventId": "e8362fcfa200b20c",
+          "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+          "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+          "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+          "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+        },
+        "baseline": {
+          "date": {
+            "fact": {
+              "value": "2026-12-03",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "showTime": {
+            "fact": {
+              "value": "20:00",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "timezone": {
+            "fact": {
+              "value": "America/Detroit",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "venue": {
+            "fact": {
+              "value": "The Ark",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "ticketUrl": {
+            "fact": {
+              "value": "https://mutotix.umich.edu/6777",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "availability": {
+            "fact": {
+              "value": null,
+              "sourceIds": [],
+              "unknownReason": "Ticket provider waiting room prevented inventory verification."
+            },
+            "sources": [],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          },
+          "price": {
+            "fact": {
+              "amount": 29,
+              "currency": "USD",
+              "basis": "lower-bound",
+              "category": null,
+              "fees": "unknown",
+              "sourceIds": [
+                "event"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "event",
+                "url": "https://theark.org/event/s-carey-261203/",
+                "retrievedAt": "2026-11-10T21:21:43Z",
+                "excerpt": "Doors Open: 7:30 PM"
+              }
+            ],
+            "checkedAt": "2026-11-10T21:21:12.649Z",
+            "origin": {
+              "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+              "eventId": "e8362fcfa200b20c",
+              "inputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/input.json",
+              "outputPath": "examples/run-66055d94-df34-4bd7-8d96-3ce885449a99-e8362fcfa200b20c/output.json",
+              "inputHash": "7a78c3d0f919e985161a6743c8ec00cc14a16f42ff96ed751f6ff7cc1fc404c5",
+              "outputHash": "9b5e5ac3d964a864e5ae217e0d17720c54987d65f2435f3060f8bbb80bab3121"
+            }
+          }
+        },
+        "lastVerifiedAt": null,
+        "lastAttemptAt": null
+      },
+      {
+        "watchKey": "19f5c4f2620dcc86",
+        "artist": "Stevie Wonder",
+        "decision": {
+          "status": "interested",
+          "feedback": ""
+        },
+        "original": {
+          "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+          "eventId": "19f5c4f2620dcc86",
+          "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+          "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+          "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+          "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+        },
+        "baseline": {
+          "date": {
+            "fact": {
+              "value": "2026-12-08",
+              "sourceIds": [
+                "listing"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "listing",
+                "url": "https://www.313presents.com/events/detail/stevie-wonder",
+                "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+                "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+              }
+            ],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "showTime": {
+            "fact": {
+              "value": "20:00",
+              "sourceIds": [
+                "listing"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "listing",
+                "url": "https://www.313presents.com/events/detail/stevie-wonder",
+                "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+                "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+              }
+            ],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "timezone": {
+            "fact": {
+              "value": "America/Detroit",
+              "sourceIds": [
+                "listing"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "listing",
+                "url": "https://www.313presents.com/events/detail/stevie-wonder",
+                "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+                "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+              }
+            ],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "venue": {
+            "fact": {
+              "value": "Fox Theatre",
+              "sourceIds": [
+                "listing"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "listing",
+                "url": "https://www.313presents.com/events/detail/stevie-wonder",
+                "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+                "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+              }
+            ],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "ticketUrl": {
+            "fact": {
+              "value": "https://www.ticketmaster.com/event/080065261D18D5BC",
+              "sourceIds": [
+                "listing"
+              ],
+              "unknownReason": null
+            },
+            "sources": [
+              {
+                "id": "listing",
+                "url": "https://www.313presents.com/events/detail/stevie-wonder",
+                "retrievedAt": "2026-11-11T01:57:06.385845+00:00",
+                "excerpt": "Paraphrase: Stevie Wonder, Fox Theatre, 2026-12-08, show 20:00, doors 19:00 local Michigan time. Pop and R&B songwriter performing Songs in the Key of Life in full. Venue advertises tickets on sale; price not displayed."
+              }
+            ],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "availability": {
+            "fact": {
+              "value": null,
+              "sourceIds": [],
+              "unknownReason": "Base evidence has no canonical availability value"
+            },
+            "sources": [],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          },
+          "price": {
+            "fact": {
+              "amount": null,
+              "currency": "USD",
+              "basis": "unknown",
+              "category": null,
+              "fees": "unknown",
+              "sourceIds": [],
+              "unknownReason": "No verified amount from checked public pages"
+            },
+            "sources": [],
+            "checkedAt": "2026-11-11T01:54:56.679Z",
+            "origin": {
+              "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+              "eventId": "19f5c4f2620dcc86",
+              "inputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/input.json",
+              "outputPath": "examples/run-3b6c539e-e32d-402b-9203-e01d38cf8ae5-19f5c4f2620dcc86/output.json",
+              "inputHash": "b513d16e3220ba8eae16a46e3c8831aed0b6ccbf98338586cf9a869183559a2f",
+              "outputHash": "0b831a2caa56287c7612338e1a501d5f4639251660ca1f77b67267506f6bc752"
+            }
+          }
+        },
+        "lastVerifiedAt": null,
+        "lastAttemptAt": null
+      }
+    ],
+    "excluded": [
+      {
+        "watchKey": "e3ffd1e1dbf6f101",
+        "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+        "artist": "Rhye",
+        "reason": "Latest human decision is pass"
+      },
+      {
+        "watchKey": "169f0d4a3a383186",
+        "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+        "artist": "Little Big Town",
+        "reason": "Latest human decision is pass"
+      },
+      {
+        "watchKey": "41b1e462350bf00f",
+        "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+        "artist": "Amythyst Kiah",
+        "reason": "Show date 2026-11-16 is in the past in America/Detroit"
+      },
+      {
+        "watchKey": "91638481adf7e5a4",
+        "runId": "run-8bb28f7f-c770-4e31-ba63-c3589f3b01db",
+        "artist": "Great Lake Swimmers",
+        "reason": "Show date 2026-11-12 is in the past in America/Detroit"
+      },
+      {
+        "watchKey": "fe7ce1b7ed814844",
+        "runId": "run-66055d94-df34-4bd7-8d96-3ce885449a99",
+        "artist": "Joshua Radin",
+        "reason": "Show date 2026-11-15 is in the past in America/Detroit"
+      },
+      {
+        "watchKey": "038c7253357e523e",
+        "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+        "artist": "The Neighbourhood",
+        "reason": "Show date 2026-11-19 is in the past in America/Detroit"
+      },
+      {
+        "watchKey": "1d8fb414af4779cb",
+        "runId": "run-3b6c539e-e32d-402b-9203-e01d38cf8ae5",
+        "artist": "Jackie Greene",
+        "reason": "Show date 2026-11-17 is in the past in America/Detroit"
+      }
+    ],
+    "historyRefs": []
+  },
+  "observations": [
+    {
+      "watchKey": "25741fabc32019ee",
+      "checkedAt": "2026-12-02T19:37:46Z",
+      "outcome": "verified",
+      "attemptedUrls": [
+        "https://theark.org/event/bedouine-261205/",
+        "https://mutotix.umich.edu/6609",
+        "https://theark.org/event/bedouine-261205/?ical=1"
+      ],
+      "identity": {
+        "explanation": "The same original official event URL identifies Bedouine at The Ark on December 5, 2026 and links to the original MUTO ticket URL.",
+        "sourceIds": [
+          "venue"
+        ]
+      },
+      "fields": {
+        "date": {
+          "value": "2026-12-05",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "showTime": {
+          "value": "20:00",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "timezone": {
+          "value": null,
+          "sourceIds": [],
+          "unknownReason": "The opened listing names the Michigan venue and clock time but does not explicitly name a timezone; calendar export was inaccessible."
+        },
+        "venue": {
+          "value": "The Ark",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "ticketUrl": {
+          "value": "https://mutotix.umich.edu/6609",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "availability": {
+          "value": null,
+          "sourceIds": [],
+          "unknownReason": "The ticket seller could not be accessed; a purchase link does not establish current inventory."
+        },
+        "price": {
+          "amount": 35,
+          "currency": "USD",
+          "basis": "lower-bound",
+          "category": null,
+          "fees": "included",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        }
+      },
+      "sources": [
+        {
+          "id": "venue",
+          "url": "https://theark.org/event/bedouine-261205/",
+          "retrievedAt": "2026-12-02T19:34:27Z",
+          "excerpt": "Paraphrase: Bedouine at The Ark, December 5, 2026, 8pm; advertised USD 35–46.50. Online and phone prices include the MUTO processing fee. The event links to MUTO /6609."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "watchKey": "e8362fcfa200b20c",
+      "checkedAt": "2026-12-02T19:37:46Z",
+      "outcome": "verified",
+      "attemptedUrls": [
+        "https://theark.org/event/s-carey-261203/",
+        "https://theark.org/events/month/2026-12/",
+        "https://theark.org/events/",
+        "https://theark.org/venue/the-ark/",
+        "https://mutotix.umich.edu/6777"
+      ],
+      "identity": {
+        "explanation": "The official December 2026 calendar links S. Carey on December 3 to the original event URL; the official venue list confirms The Ark and its ticket link targets original MUTO /6777.",
+        "sourceIds": [
+          "calendar",
+          "venue"
+        ]
+      },
+      "fields": {
+        "date": {
+          "value": "2026-12-03",
+          "sourceIds": [
+            "calendar"
+          ],
+          "unknownReason": null
+        },
+        "showTime": {
+          "value": "20:00",
+          "sourceIds": [
+            "calendar"
+          ],
+          "unknownReason": null
+        },
+        "timezone": {
+          "value": null,
+          "sourceIds": [],
+          "unknownReason": "Opened calendar and venue pages do not explicitly name a timezone; the detailed event page remained behind request verification."
+        },
+        "venue": {
+          "value": "The Ark",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "ticketUrl": {
+          "value": "https://mutotix.umich.edu/6777",
+          "sourceIds": [
+            "venue"
+          ],
+          "unknownReason": null
+        },
+        "availability": {
+          "value": null,
+          "sourceIds": [],
+          "unknownReason": "MUTO returned an access error, so current inventory could not be verified."
+        },
+        "price": {
+          "amount": 29,
+          "currency": "USD",
+          "basis": "lower-bound",
+          "category": null,
+          "fees": "unknown",
+          "sourceIds": [
+            "calendar"
+          ],
+          "unknownReason": null
+        }
+      },
+      "sources": [
+        {
+          "id": "calendar",
+          "url": "https://theark.org/events/month/2026-12/",
+          "retrievedAt": "2026-12-02T19:34:57Z",
+          "excerpt": "Paraphrase: December 2026 calendar lists S. Carey with Hrishikesh Hirway on December 3 at 8pm, advertised USD 29, linking to the original s-carey-261203 event page."
+        },
+        {
+          "id": "venue",
+          "url": "https://theark.org/venue/the-ark/",
+          "retrievedAt": "2026-12-02T19:36:01Z",
+          "excerpt": "Paraphrase: The venue list shows S. Carey on December 3 at 8pm at The Ark, Ann Arbor, advertised USD 29; its ticket link targets MUTO /6777."
+        }
+      ],
+      "reason": null
+    },
+    {
+      "watchKey": "19f5c4f2620dcc86",
+      "checkedAt": "2026-12-02T19:37:46Z",
+      "outcome": "verified",
+      "attemptedUrls": [
+        "https://www.313presents.com/events/detail/stevie-wonder",
+        "https://www.ticketmaster.com/event/080065261D18D5BC",
+        "https://www.313presents.com/events/detail/stevie-wonder-2026"
+      ],
+      "identity": {
+        "explanation": "The original Ticketmaster event ID still identifies Stevie Wonder, December 8, 2026 at Fox Theatre Detroit. The page explicitly marks this event cancelled. The venue name is normalized to the existing Fox Theatre label, not a relocation.",
+        "sourceIds": [
+          "ticketmaster"
+        ]
+      },
+      "fields": {
+        "date": {
+          "value": "2026-12-08",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "showTime": {
+          "value": "20:00",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "timezone": {
+          "value": "America/Detroit",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "venue": {
+          "value": "Fox Theatre",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "ticketUrl": {
+          "value": "https://www.ticketmaster.com/event/080065261D18D5BC",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "availability": {
+          "value": "cancelled",
+          "sourceIds": [
+            "ticketmaster"
+          ],
+          "unknownReason": null
+        },
+        "price": {
+          "amount": null,
+          "currency": "USD",
+          "basis": "unknown",
+          "category": null,
+          "fees": "unknown",
+          "sourceIds": [],
+          "unknownReason": "The opened cancelled event page states prices are in USD but provides no current ticket amount."
+        }
+      },
+      "sources": [
+        {
+          "id": "ticketmaster",
+          "url": "https://www.ticketmaster.com/event/080065261D18D5BC",
+          "retrievedAt": "2026-12-02T19:34:57Z",
+          "excerpt": "Paraphrase: The original Stevie Wonder event is listed for December 8, 2026, 8pm at Fox Theatre Detroit, with the sale ending at 8pm EST. An explicit Event Cancelled notice states the organizer cancelled the event. No current ticket price is shown."
+        }
+      ],
+      "reason": null
+    }
+  ]
+}

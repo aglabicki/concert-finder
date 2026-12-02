@@ -31,7 +31,7 @@
       </bpmn:dataOutputAssociation>
     </bpmn:userTask>
     <bpmn:serviceTask id="find_concerts" name="Find and document concert listings&#10;find-concerts.md">
-      <bpmn:documentation>ps5/skills/find-concerts/SKILL.md</bpmn:documentation>
+      <bpmn:documentation>skills/find-concerts/SKILL.md</bpmn:documentation>
       <bpmn:incoming>to_find_concerts</bpmn:incoming>
       <bpmn:outgoing>to_save_candidates</bpmn:outgoing>
       <bpmn:property id="find_concerts_input" name="__targetRef_placeholder" />
@@ -44,7 +44,7 @@
       </bpmn:dataOutputAssociation>
     </bpmn:serviceTask>
     <bpmn:scriptTask id="save_candidates" name="Validate inputs and calculate known costs&#10;concert.mjs">
-      <bpmn:documentation>ps5/concert.mjs</bpmn:documentation>
+      <bpmn:documentation>concert.mjs</bpmn:documentation>
       <bpmn:incoming>to_save_candidates</bpmn:incoming>
       <bpmn:outgoing>to_assess_concerts</bpmn:outgoing>
       <bpmn:property id="save_candidates_input" name="__targetRef_placeholder" />
@@ -60,7 +60,7 @@
       </bpmn:dataOutputAssociation>
     </bpmn:scriptTask>
     <bpmn:serviceTask id="assess_concerts" name="Assess fit and explain trade-offs&#10;assess-concerts.md">
-      <bpmn:documentation>ps5/skills/assess-concerts/SKILL.md</bpmn:documentation>
+      <bpmn:documentation>skills/assess-concerts/SKILL.md</bpmn:documentation>
       <bpmn:incoming>to_assess_concerts</bpmn:incoming>
       <bpmn:outgoing>to_review_recommendations</bpmn:outgoing>
       <bpmn:property id="assess_concerts_input" name="__targetRef_placeholder" />
@@ -97,7 +97,7 @@
       </bpmn:dataOutputAssociation>
     </bpmn:userTask>
     <bpmn:scriptTask id="save_results" name="Save assessments and decisions&#10;concert.mjs">
-      <bpmn:documentation>ps5/concert.mjs</bpmn:documentation>
+      <bpmn:documentation>concert.mjs</bpmn:documentation>
       <bpmn:incoming>to_save_results</bpmn:incoming>
       <bpmn:outgoing>to_results_saved</bpmn:outgoing>
       <bpmn:property id="save_results_input" name="__targetRef_placeholder" />

@@ -114,8 +114,8 @@
     <bpmn:sequenceFlow id="to_save_refresh" sourceRef="review_changes" targetRef="save_refresh" />
     <bpmn:sequenceFlow id="to_refresh_saved" sourceRef="save_refresh" targetRef="refresh_saved" />
     <bpmn:dataStoreReference id="saved_choices" name="Completed concert evidence (examples/ and runs/)" />
-    <bpmn:dataStoreReference id="refresh_work" name="Refresh workspace (watchlist/; proposed)" />
-    <bpmn:dataStoreReference id="refresh_history" name="Refresh history and reports (watchlist/; proposed)" />
+    <bpmn:dataStoreReference id="refresh_work" name="Refresh workspace (watchlist/work/)" />
+    <bpmn:dataStoreReference id="refresh_history" name="Refresh history and reports (watchlist/history/)" />
   </bpmn:process>
   <bpmndi:BPMNDiagram id="diagram">
     <bpmndi:BPMNPlane id="plane" bpmnElement="watchlist_collaboration">

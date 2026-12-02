@@ -5,18 +5,18 @@ description: Assess saved real concert inputs against one local user's preferenc
 
 # Assess concerts
 
-Implemented local workflow. Use `ps5/concert.mjs` and the exact schema in
-`ps5/DATA_FORMAT.md`; commands below assume the working directory is `ps5`.
+Use `concert.mjs` and the exact schema in `DATA_FORMAT.md`. Run the commands below
+from the repository root.
 
 ## Inputs and permissions
 
 Read the current batch's immutable input records, captured profile and program-
 calculated facts. Use the captured profile, not a subsequently edited profile.
-Write only assessment fields in ps5/staging/<run-id>.json. Do not edit source
+Write only assessment fields in `staging/<run-id>.json`. Do not edit source
 inputs, the profile, existing outputs, human decisions or other files. Steps run
 sequentially; finish writing before handing the batch to the human reviewer.
 
-Read the immutable inputs at `ps5/examples/<run-id>-<event-id>/input.json`.
+Read the immutable inputs at `examples/<run-id>-<event-id>/input.json`.
 Use `node concert.mjs review RUN_ID` to display the recalculated facts and later
 the staged assessments. Write assessments as a map keyed by the program eventId,
 with recommendation, musicFit, tradeoffs, uncertainties and sourceIds exactly as

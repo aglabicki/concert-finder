@@ -1,7 +1,7 @@
 # Concert data format
 
-All records are UTF-8 JSON. Paths are relative to `ps5`. The implementation is
-`lib/model.mjs` (facts/calculations) and `lib/store.mjs` (run lifecycle).
+All records are UTF-8 JSON. Paths are relative to the repository root. The
+implementation is `lib/model.mjs` (facts/calculations) and `lib/store.mjs` (run lifecycle).
 
 `profile.json` has `origin`, IANA `timezone`, `travelMode`, nonnegative
 `maxOneWayMinutes` and `maxOutingCost`, three-letter uppercase `currency`, a
